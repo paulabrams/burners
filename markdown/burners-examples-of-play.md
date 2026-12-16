@@ -121,7 +121,7 @@ Threat overcome → **vent 2 → Heat 7.**
 
 - **Clocks:** this table uses the Turn Check instead of counting Turns. Red and black when the crew spends a Turn, makes noise, or moves into a new area: red 1, then at or under the dungeon level, wandering monster; black 1, then anything whose Durability the roll beats goes out. An Hour Rest (an hour quiet, food and water) restores HP if unwounded. Magic out of combat is noise. See [[Burners Referee Guide#Turn Check]].
 - **One roll out of combat:** `2d6 + Approach` vs Risk. Traps — see [[Burners Principles#Pools, not fixed numbers]].
-- **Fuel is rolled on each Roll Initiative** — full pool on round 1; from round 2 on, refill one Fuel die per character level and roll those in. PC Initiative = count of 3s and 4s. Enemy groups: **1d6** each round (not Heat, not HD + weapon). Round 1 surprise: surprised side dead last.
+- **Fuel is rolled on each Roll Initiative** — full pool on round 1 (level plus gear dice, plus a light-kit die for three or more empty slots); from round 2 on, top off: keep what you didn't burn and roll your level, 1 per counted item still in hand, and your light-kit die, never past your maximum. PC Initiative = count of 3s and 4s. Enemy groups: **1d6** each round (not Heat, not HD + weapon). Round 1 surprise: surprised side dead last.
 - **Damage you announce; the Referee converts.** Hits = ⌈damage ÷ 5⌉; closed → −1, always (armor is one card of soak). Claim the **right tool** to burn one extra Fuel into the blow (its face adds to damage). Face-down first, then face-up. **Cracked!** = last face-down gone (signal; the −1 ends). Dead = pile gone. See [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]].
 - **Defense (Burners):** melee 1 die (no limit once you have meleed this round); missile 1 die (2 with Cover); magic no limit. **Block** / **Counterattack** / **Cover**: [[Burners Adventure Game]]. Monsters at speed have **no free Defend**.
 - **The Wound model:** see [[Burners Principles#HP is plot armor; past 0 it gets real]].
@@ -155,39 +155,39 @@ The sharper casts a working at Brand. **A hostile spell is an attack: roll initi
 
 | Side | Fuel pool | Initiative |
 | --- | --- | --- |
-| **Kragg** (tankard, axe on back) | 4 empty + 1 level = **5** | **3** (three 3s/4s) |
-| **Sefa** (knife in boot — a holdout) | 4 empty + 1 level = **5** | **1** |
-| **Brand** (sword at hip, not in hand) | 4 empty + 1 level = **5** | **1** |
-| **Ilsa** (5 Sorcerie slots declared; wand Arcana 1; leather 2; no spear tonight) | 4 empty + 1 wand + 1 level = **6** | **1** |
-| **Enemy group** (sharper + bravos) | — | **1d6 = 2** |
+| **Kragg** (tankard, axe on back) | 1 light kit + 1 level = **2** | **1** (rolls 6, 4) |
+| **Sefa** (knife in boot — a holdout) | 1 light kit + 1 level = **2** | **0** (rolls 5, 2) |
+| **Brand** (sword at hip, not in hand) | 1 light kit + 1 level = **2** | **0** (rolls 5, 5) |
+| **Ilsa** (5 Sorcerie slots declared; wand Arcana 1; leather 2; no spear tonight) | 1 wand + 1 light kit + 1 level = **3** | **0** (rolls 6, 5, 2) |
+| **Enemy group** (sharper + bravos) | — | **1d6 = 1** |
 | **Sharper** (HD 1 → **2 face-up**; Illusione hand; *Bewitch* ready) | free cast / quotes | — |
 | **Bravos** (knives; HD 1 → **2 face-up** each) | knife quote **2** each | — |
 
-Order: monsters act on **2**. Before: Kragg (**3**). After: Brand, Sefa, Ilsa (**1**s; players coordinate). **Kragg acts before the man whose spell started the fight.**
+Order: monsters act on **1**. Before: Kragg (**1**, a match). After: Brand, Sefa, Ilsa (**0**s; players coordinate). **Kragg acts before the man whose spell started the fight.**
 
 **Round 1.**
 
-- **Kragg** (Veteran, two attacks; the axe stays sheathed — this is a tavern) burns a held 6 to strike a **Spark**, then Fuels it with 5,4 to **Man-handle** — heaves the table into the sharper. Force 9; the Referee gives the sharper two free contest dice (4,2 = 6) → bowled over, **in the dirt**. The working is already in the air; it resolves on the enemy beat. Kragg spends one Veteran attack to **Block** for Brand. *(Kragg 5→2 dice; order stays locked.)*
+- **Kragg** (Veteran, two attacks; the axe stays sheathed — this is a tavern) burns his 6 to strike a **Spark**, then Fuels it with the 4 to **Man-handle** — heaves the table into the sharper. Force 4; the Referee gives the sharper two free contest dice (2,1 = 3) → bowled over, **in the dirt**. The working is already in the air; it resolves on the enemy beat. Kragg has no dice left to Block with. *(Kragg 2→0 dice; order stays locked.)*
 - **Enemy group:**
-  - **Sharper** (from the floor) finishes the cast — *Bewitch*: cast total **5**. The card taps. **Ilsa is adjacent and Wards**: Sorcerie 1, burns **1** Fuel (a 4), cutting the cast to **1**. **Brand then Defends** with 1 die (a 3) → fully defended. No charm. *(Ilsa 6→5; Brand 5→4.)*
-  - **Bravo 1** lunges at Sefa, knife quote **2** pressed (+**2**) → **4**. Sefa has not meleed → one die: burns a 3 → 1 through, no armor tonight → **Sefa 3 HP → 2.** *(Sefa 5→4.)*
+  - **Sharper** (from the floor) finishes the cast — *Bewitch*: cast total **5**. The card taps. **Ilsa is adjacent and Wards**: Sorcerie 1, burns **1** Fuel (the 2), cutting the cast to **3**. **Brand then Defends** with 1 die (a 5) → fully defended. No charm. *(Ilsa 3→2; Brand 2→1.)*
+  - **Bravo 1** lunges at Sefa, knife quote **2** pressed (+**2**) → **4**. Sefa has not meleed → one die: burns the 2 → 2 through, no armor tonight → **Sefa 3 HP → 1.** *(Sefa 2→1.)*
   - **Bravo 2** hesitates — his partner is still up, the sharper is in the dirt. **Morale check (2d6 under Morale 7): 6 — holds**, barely. He circles.
-- **Ilsa** (Ward was not her turn): casts *Adhere*. 1 die = **6** cast total (Spark). Card taps. At speed the sharper has no free Defend — hand sticks to the floorboards (effect lane, **no Hits**; stack still **2 face-up**). She Fuels the Spark: glue catches the other wrist too. *(Ilsa 5→3.)*
-- **Brand** rises, sword *now* in hand (drawing comes free with his Action), and swings at bravo 1: 1 die = **5** → Hits ⌈5÷5⌉ = **1** (all face-up) → **1 face-up left**; second Veteran attack burns a **4** → **1 Hit** → pile gone. *(Brand 5→3.)*
-- **Sefa** draws the holdout — **1 Fuel to pull it in a fight** — and marks bravo 2. *(Sefa 4→3.)*
+- **Ilsa** (Ward was not her turn): casts *Adhere*. 1 die = **6** cast total (Spark). Card taps. At speed the sharper has no free Defend — hand sticks to the floorboards (effect lane, **no Hits**; stack still **2 face-up**). She Fuels the Spark with the 5: glue catches the other wrist too. *(Ilsa 2→0.)*
+- **Brand** rises, sword *now* in hand (drawing comes free with his Action), and swings at bravo 1: 1 die = **5** → Hits ⌈5÷5⌉ = **1** (all face-up) → **1 face-up left**. *(Brand 1→0.)*
+- **Sefa** draws the holdout — **1 Fuel to pull it in a fight** — and marks bravo 2. *(Sefa 1→0.)*
 
-**Round 2.** Roll Initiative: refill +1 die each, recount 3s/4s; enemy group rolls **1d6** again. Kragg still tops it.
+**Round 2.** Roll Initiative: everyone tops off (level plus light-kit die, nobody holding Trait gear — 2 new dice each, 3 for Ilsa with her wand), recount 3s/4s; enemy group rolls **1d6** again. Kragg still tops it.
 
-- **Kragg's** refill is a 6. He burns it to strike a **Spark**, then Fuels it with 4,3 to haul the sharper up by the collar — a **Man-handle** to grapple, force 7 against a man in the dirt, pinned; the Referee rules there is no real contest. Held fast. *(Kragg 3→0.)*
+- **Kragg** tops off with a 6 and a 4. He burns the 6 to strike a **Spark**, then Fuels it with the 4 to haul the sharper up by the collar — a **Man-handle** to grapple, force 4 against a man in the dirt, pinned; the Referee rules there is no real contest. Held fast. *(Kragg 2→0.)*
 - **Sharper**, ringless and in a fist: folds. "Enough — *enough*."
-- **Bravo 2** — his principal just quit: **Morale check: 10 — breaks**, and he's out the door.
+- **Bravos** — their principal just quit. Bravo 2: **Morale check: 10 — breaks**, and he's out the door. Bravo 1, one face-up card left: **9 — breaks**, right behind him.
 - Fight over. It never rose past the floor: **Heat 5**, and the room saw the *other* table start it.
 
 ### After
 
 - **The deal:** Marlow, dusting off his coat, pays **350 gp** for the papers — the crew's read was true, and the botched charm shamed his table, which is worth 50 gp of face. Money changes hands over a righted table.
 - **The take:** 350 gp, one confiscated **ring** (Arcana find; no bonus cards), and a bravo's knife in the floorboards.
-- **Hurts:** Sefa 2/3 HP — an hour's rest with food refills her. Nobody wounded, nobody dead, nothing burned. In a tavern that is a masterpiece of restraint.
+- **Hurts:** Sefa 1/3 HP — an hour's rest with food refills her. Nobody wounded, nobody dead, nothing burned. In a tavern that is a masterpiece of restraint.
 - **Heat:** cools to the town base at downtime. The Gulls' Rest will serve them again. Marlow will not forget.
 
 ### Procedure Notes
@@ -195,7 +195,7 @@ Order: monsters act on **2**. Before: Kragg (**3**). After: Brand, Sefa, Ilsa (*
 - **Social scenes:** see [[Burners Principles#Two engines]] and [[Burners Principles#Heat is collateral]]. Heart pays for risky reads and squeezes as Pay rolls.
 - **Heat is the social gauge too.** The meet opened at 4, climbed on a botched press, and a revealed threat set a floor. When steel came out, enemy **Initiative** was a **group 1d6**, not Heat.
 - **Declaring an attack is "roll initiative" — and the declarer is not first.** The sharper's charm started the fight and Kragg still beat him to the floor. A hostile working where no fight is underway triggers initiative like a drawn blade; nobody gets a free strike for moving first in the fiction (no surprise here — both sides knew steel was coming).
-- **You fight with what's in hand.** Tavern pools are thin: sheathed swords and slung axes throw no dice on the Fuel roll. Ilsa's **wand Arcana** and empty pack carried her share — empty Sorcerie slots add nothing. Brand's draw came free with his Action; Sefa's holdout cost the 1 Fuel a holdout costs.
+- **You fight with what's in hand.** Tavern pools are thin: sheathed swords and slung axes throw no dice on the Fuel roll. Everyone rolls level plus a light-kit die; Ilsa's **wand Arcana** gives her one more — empty Sorcerie slots add nothing. Brand's draw came free with his Action; Sefa's holdout cost the 1 Fuel a holdout costs.
 - **Ward, shown:** Ilsa cuts the cast with ≤ Sorcerie Level Fuel; Brand then Defends the remainder. Control never lands partially on a clean stop.
 - **Control lands as an effect, not HP:** see [[Burners Principles#Harm and effect are separate lanes]]. Had the charm landed, Brand loses no HP — the crew attacks the reason (concentration, hand, skin).
 - **Morale as written (2d6 vs the score):** the bravos were never going to die for Marlow's face. One blow and one bad round asked the question twice, and the second answer was the door.

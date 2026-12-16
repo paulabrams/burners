@@ -254,7 +254,7 @@ Magic schools are Sorcerie Traits, and trained-only. Hold the Trait and the scho
 
 ### Starting Gear
 
-You begin carrying the clothes on your back and three freebies: a **coin purse**, a **shiv**, and a **fire starter**. They're hidden somewhere on your body and take no slots. They don't count against your twelve, and they aren't on the party's list. The purse holds 20 coins free. Any more takes slots, or stays stowed in town — see *Coin* in the glossary.
+You begin carrying the clothes on your back and three freebies: a **coin purse**, a **shiv**, and a **fire starter**. They're hidden somewhere on your body and take no slots. They don't count against your twelve, and they aren't on the party's list. The party's starting inventory below is in effect a freebie too: shared common gear (food, rope, bedrolls and the like) that counts against no one's slots. See [[inventory-baggage-proposal]]. The purse holds 20 coins free. Any more takes slots, or stays stowed in town — see *Coin* in the glossary.
 
 **The party's starting inventory.** Common gear isn't handed out to each of you. The party starts with one shared list, on a single sheet of paper:
 

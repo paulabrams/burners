@@ -113,7 +113,7 @@ Threat overcome → **vent 2 → Heat 7.**
 - **Downtime:** Heat cools to base; the job stayed quiet, so the town base is unchanged.
 - **Take:** strongbox (Referee: 400 gp + deed papers), 120 gp, silvered knife, **the Cellarer's grave-sword** — old, fine make, a worn-off name (a Signature waiting to be read) — and its **grave-byrnie** (mail; Kragg claims it).
 - **Hurts:** Brand at **1 HP** (no Wound — the pit and the press stung but did not drive past 0). Ilsa unhurt. Hour Rest refills Brand. Ilsa may spend a sleep-recovery card to untap *Adhere*.
-- **Torches spent:** 2 (one drowned in the flood). **Turn Checks:** 7, one wandering monster. Nobody counted Turns.
+- **Torches spent:** 2 (one drowned in the flood), restocked from the party inventory, which never runs out of torches. **Turn Checks:** 7, one wandering monster. Nobody counted Turns.
 
 ---
 

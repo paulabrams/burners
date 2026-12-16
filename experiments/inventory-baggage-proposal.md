@@ -58,6 +58,8 @@ These are in the rules now, apart from this proposal. Worth fixing when it goes 
 
 **Three freebies (Paul, 2026-12-16).** Each character has a coin purse (20 coins free), a shiv, and a fire starter, hidden on the body. They take no slots and are neither in the personal slot count nor on the party list. Weapons and armor stay with each character.
 
+**Always stocked with torches (Paul, 2026-12-16).** Now in core: as long as you can reach the party inventory, you never run out of torches, because you're Burners and always resupplying it. Reaching the party inventory takes a Turn (ten minutes), never in combat, so this proposal's access rule is in core too. Cut off from it, you have only what you carry.
+
 ## Removed
 
 **Worn-pack Fuel cap (Paul, 2026-12-16).** Removed from the rules to reduce pack friction. The *Your pack* paragraph ("caught with it on, your maximum is only your level"; dropping it mid-fight takes your Action) is gone from Combat, along with "Caught with the pack on" in the four starting examples and the FAQ. Players no longer think about their pack for Fuel. A worn backpack still takes its 3 slots, so it still counts against empty slots for the light-kit die. No longer an open question.

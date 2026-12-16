@@ -137,12 +137,12 @@ When it counts, roll black again, once for everything in use. Anything whose **D
 | In use | Durability | Light |
 | --- | --- | --- |
 | Rag-on-a-stick | 0: out whenever black counts | As a candle. Free, 1 slot. |
-| Torch | 1 | 30′. Bundle of 6: 1 gp, 1 slot ([[Burners Equipment]]). |
+| Torch | 1 | 30′. Bundle of 6: 1 gp, 1 slot ([[Burners Equipment]]). The party inventory never runs out of them. |
 | Candle | 1 | 5′. Bundle of 6: 1 gp, 1 slot. |
 | Lantern flask | 4 | 30′. Lantern 10 gp; oil 2 gp; 1 slot each. |
 | A spell that lasts Turns | its spell level | |
 
-Every lit torch shares a Durability, so they go out together. That's a scramble in the dark, and that's the point. Other things that run down (a wedged door, burning oil across a corridor, bait left for a pursuer) can take a Durability and ride the same roll.
+Every lit torch shares a Durability, so they go out together. That's a scramble in the dark, and that's the point. Torches are never scarce while the crew can reach its party inventory, which is always stocked with them (see *Party inventory* in [[Burners Adventure Game]]). Reaching it takes a Turn, though, never mid-fight, and a crew cut off from it has only the torches it carries. Other things that run down (a wedged door, burning oil across a corridor, bait left for a pursuer) can take a Durability and ride the same roll.
 
 ### Both 1s
 

@@ -98,7 +98,7 @@ Your character's Theme and Traits can help back up your approach.
 
 - **Inventory slots:** twelve slots for weapons, armor, gear, and baggage. Your three freebies (coin purse, shiv, fire starter) ride hidden on your body and take none of them. Weapons and armor are always yours, in your slots; common gear goes on the party inventory. Big items (a sword, a shield, a backpack) use more than one. What you hold in your hands still takes its slots: a sword in the fist counts the same as a sword on the belt. A **Boss** may split some of the twelve into **Muster slots** (see *Muster*). Pack beasts and mounts you buy to carry or ride sit **off** the twelve — see [[Burners Equipment#Animals and mounts]].
 
-- **Party inventory:** one shared list for the whole party, on a single sheet of paper. Anyone can use anything on it. The items are spread across the party; who holds what is decided only when someone falls or sets gear down. It takes none of your twelve slots and has no per-character cap: you can't stash what you couldn't haul. Keeping the list is a table job that rotates between players, the **quartermaster**. See *Starting Gear*.
+- **Party inventory:** one shared list for the whole party, on a single sheet of paper. Anyone can use anything on it. The items are spread across the party; who holds what is decided only when someone falls or sets gear down. It takes none of your twelve slots and has no per-character cap: you can't stash what you couldn't haul. Keeping the list is a table job that rotates between players, the **quartermaster**. Reaching it takes a Turn (ten minutes), never in combat. **It's always stocked with torches:** you're Burners, so you're always resupplying it, and as long as you can reach the party inventory you never run out of torches. Torches you take from it ride in your slots like any gear (a bundle of six to a slot), and a torch in hand follows the normal held-item rules. Cut off from the party inventory (lost, separated, fled without it) and you have only what you carry. See *Starting Gear*.
 
 - **Baggage:** small items can share a slot if they ride in a pouch, quiver, or satchel (1 slot). A backpack (3 slots) holds bedroll, rope, rations, and loot efficiently, but takes ten minutes to unpack.
 
@@ -263,6 +263,7 @@ You begin carrying the clothes on your back and three freebies: a **coin purse**
 - one week of rations for each Burner
 - fifty feet of rope for each Burner
 - a tinder box for each Burner
+- torches, always stocked: as long as you can reach the party inventory, you never run out (see *Party inventory* in the glossary)
 
 Anyone can use anything on the list. The gear is spread across the party; who holds what is decided only when someone falls or sets gear down. The list takes none of your twelve slots, and there's no per-character cap on it: you can't stash what you couldn't haul. Pull something off it into your own slots to have it ready. Gear the party buys later goes on the list too, or in someone's slots.
 

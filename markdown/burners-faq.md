@@ -49,7 +49,7 @@ That also means you cannot really attack and then retreat. Breaking away under t
 
 ### Where do my dice come from?
 
-Your level plus your gear dice: the slots of each weapon and shield in your hands and each Arcana your Approaches cover. A Sorcerer gets no dice for a sword unless she has a level in Sword. Armor gives AC, not dice. Three or more empty slots give one die (never more than one). A Boss adds a die for each filled Muster slot. Caught with your pack on, you roll only your level.
+Your level plus your gear dice: the slots of each weapon and shield in your hands and each Arcana your Approaches cover. A Sorcerer gets no dice for a sword unless she has a level in Sword. Armor gives AC, not dice. Three or more empty slots give one die (never more than one). A Boss adds a die for each filled Muster slot.
 
 A weapon's **slots** are its reach: when held attacks go off together, more slots strikes first. A two-hander of 3+ slots also burns a second die on the blow, when nothing is in the way of the swing.
 

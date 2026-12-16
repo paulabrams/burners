@@ -273,7 +273,7 @@ A sample buy, 53 gp of your hundred, filling all twelve slots:
 - Arming sword — 2 slots, 10 gp
 - Rondel dagger — 1 slot, 3 gp
 
-Mail soaks 3 off every blow. Caught with the pack on, you roll only your level: 1 die. Leave the pack somewhere safe and the sword in your hand adds its 2, and the three empty slots add a light-kit die: 4 dice. The rondel rides the belt and gives nothing until it's drawn. Mail plus pack leave only three slots for steel, so the heater stays home until you drop the pack; carry it instead and you roll 6. Plate wants a Trait (*plate armor*); field and full plate are rare fitted harness. Full prices: *Weapons, Armor, and Shields* below.
+Mail soaks 3 off every blow. You roll your level plus the sword in your hand: 3 dice. With no empty slots there's no light-kit die. The rondel rides the belt and gives nothing until it's drawn. Mail plus pack leave only three slots for steel, so the heater stays home; carry it instead of the pack and you roll 6. Plate wants a Trait (*plate armor*); field and full plate are rare fitted harness. Full prices: *Weapons, Armor, and Shields* below.
 
 At Sword 1 you are already a Veteran: two attacks a round. See *Veteran Attacks* under Combat.
 
@@ -305,7 +305,7 @@ Retainer (from your gold):
 - Arming sword — 2 slots, 10 gp
 - Heater shield — 3 slots, 6 gp
 
-Your Fuel: pack off, level 1, plus 1 Muster die for the retainer's seat, plus a light-kit die for four empty slots — 3 dice. The spear isn't Heart gear, so it gives none; a mace or rod would. Caught with the pack on, 1. The retainer rolls its own Fuel when you play it: half level (0) plus its sword and heater — 5 dice. Muster slots hold people, or a rod or mace of command. A leader spends on their people — one purse, and it is yours. Manage, Loyalty, half power, and the rest of Muster live on [[Burners Muster]].
+Your Fuel: level 1, plus 1 Muster die for the retainer's seat — 2 dice. One empty slot gives no light-kit die. The spear isn't Heart gear, so it gives none; a mace or rod would. The retainer rolls its own Fuel when you play it: half level (0) plus its sword and heater — 5 dice. Muster slots hold people, or a rod or mace of command. A leader spends on their people — one purse, and it is yours. Manage, Loyalty, half power, and the rest of Muster live on [[Burners Muster]].
 
 ### The Starting Journeyman
 
@@ -321,7 +321,7 @@ A sample buy after the free tool, 23 gp of your sixty, filling all twelve:
 - Dagger — 1 slot, 3 gp
 - Empty — 4 slots
 
-Your Fuel: pack off, level 1, plus the hunting bow's 2 in your hands, plus a light-kit die — 4 dice. Caught with the pack on, 1. Light kit, room for the road and what you find on it. Your Craft is how the band endures the wilds (see *The Journeyman's craft*).
+Your Fuel: level 1, plus the hunting bow's 2 in your hands, plus a light-kit die for four empty slots — 4 dice. Light kit, room for the road and what you find on it. Your Craft is how the band endures the wilds (see *The Journeyman's craft*).
 
 A Canting Journeyman who takes the Canting Trait and walks that road declares 7 physical + 5 kicks — same slot-split rules as Sorcerie slots, different name — but starts with no spells and an empty hand until they learn Canting in play. See *The Canting Journeyman* on [[Burners Sorcerie]].
 
@@ -351,7 +351,7 @@ Physical (7):
 - Dagger — 1 slot, 3 gp
 - Empty — 1 slot
 
-Your Fuel: pack off, level 1, plus the wand's 1, plus a light-kit die for four empty physical slots — 3 dice. A staff (3 slots) would give 5. Caught with the pack on, 1. Sorcerie slots never count as empty. The magic is already yours.
+Your Fuel: level 1, plus the wand's 1 — 2 dice. One empty physical slot gives no light-kit die. A staff (3 slots) would give 4. Sorcerie slots never count as empty. The magic is already yours.
 
 Two of your school's six 1st-level spells are not in your personal spellbook. Those, deeper spells, other schools, and more Arcana are your hunt. Extra costume Arcana runs 100 gp apiece in town; enchanted Arcana stays a find. Found **true writings** you can read let you memorize that one working while they are in reach; scribing into your personal spellbook costs **time**, not 100 gp per spell — the true work remains. The personal spellbook is not a party resource — if you die, it does not teach the next mage. *Read Magic* identifies loot — it is not required to learn. See [[Burners Sorcerie]].
 
@@ -679,8 +679,6 @@ A level 1 Veteran with a trained arming sword (2) and heater (3) rolls 6. With a
 **Drop it, lose its dice.** Drop an item, stow it, throw it, or have it knocked away, and lose dice equal to its slots. It stops adding to your top-off, too. If you can't tell which dice came from it, drop that many and re-roll the rest of your hand.
 
 **Pick it up, draw it.** A weapon you pick up or draw mid-fight gives no dice now. From the next Roll Initiative it adds 1 to your top-off if you have its Trait.
-
-**Your pack.** Leave your pack in a room that feels safe. Caught with it on, your maximum is only your level. Dropping it mid-fight takes your Action; from the next Roll Initiative your gear counts again.
 
 **Fatigue.** In a long fight, fatigue fills one of your empty slots, then another, as you tire. A day without food or a night without sleep fills one too. Fall below three empty slots and you lose your light-kit die from the next Roll Initiative. With no empty slot, drop something to make room. Rest, food, and sleep clear it.
 

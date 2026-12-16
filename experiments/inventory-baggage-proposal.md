@@ -41,20 +41,24 @@ Getting something out of a container takes a full action.
 
 - [Glossary: Coin through Gear dice](../markdown/burners-adventure-game.md#L95-L105). *Inventory slots* gives each character twelve; the shared list replaces that as the party's limit. *Baggage* says small items share a slot in a pouch, quiver, or satchel, and a backpack takes ten minutes to unpack; under the proposal containers never add room, only identical small items nest, a container takes an action, and the ten minutes belong to the party list.
 - [Starting Gear](../markdown/burners-adventure-game.md#L253-L257). "Keeping it as a backpack means you can free up 3 slots by dropping it" goes; the backpack holds its 3 slots inside, with straps outside.
-- [Gear dice and Fuel](../markdown/burners-adventure-game.md#L669-L685). The light-kit die, Fatigue, and *Your pack* all count empty personal slots. They need rewording once personal slots come from containers and the party list has no cap. *Your pack* ("caught with it on, your maximum is only your level") becomes the pack-in-hand Fuel cost.
+- [Gear dice and Fuel](../markdown/burners-adventure-game.md#L669-L683). The light-kit die and Fatigue count empty personal slots. They need rewording once personal slots come from containers and the party list has no cap. The worn-pack Fuel cap (*Your pack*) is already gone; see *Removed* below.
 - [Sorcerie: Starting Out](../markdown/burners-sorcerie.md#L96-L124) and [Sorcerie Slots and Arcana](../markdown/burners-sorcerie.md#L165-L216). Sorcerers declare 7 physical and 5 Sorcerie slots, and Canting Journeymen 7 physical and 5 kicks, out of the twelve. With no twelve-slot cap, the split needs a new base: what sets hand size if the physical side has no cap?
 
 ## Known inconsistencies
 
 These are in the rules now, apart from this proposal. Worth fixing when it goes in.
 
-- **"Your 1s" vs "Your 6s."** [burners-principles.md, line 97](../markdown/burners-principles.md#L97) still says "a 1 burned with an item you have the Trait for adds the item's slots." Core now uses [Your 6s](../markdown/burners-adventure-game.md#L709): a 6 burned on a cast or Ward with an Arcana you have the Trait for may add its slots.
+- **"Your 1s" vs "Your 6s."** [burners-principles.md, line 97](../markdown/burners-principles.md#L97) still says "a 1 burned with an item you have the Trait for adds the item's slots." Core now uses [Your 6s](../markdown/burners-adventure-game.md#L707): a 6 burned on a cast or Ward with an Arcana you have the Trait for may add its slots.
 - **Mail slot count.** Herrick's sheet in burners-campaigns ([lothian/characters/herrick.md, line 19](https://github.com/paulabrams/burners-campaigns/blob/af32df0/lothian/characters/herrick.md#L19)) lists chainmail at 5 slots. Core [says 6](../markdown/burners-adventure-game.md#L271).
 - **Lothian Fuel rule.** [lothian/rules-update-2026-10-15.md, line 9](https://github.com/paulabrams/burners-campaigns/blob/af32df0/lothian/rules-update-2026-10-15.md#L9) still says Fuel is level plus empty slots (up to 4), and weapons and shields add no dice. Core uses gear-in-hand Fuel: level plus the slots of covered weapons, shields, and Arcana, plus one light-kit die.
 
+## Removed
+
+**Worn-pack Fuel cap (Paul, 2026-12-16).** Removed from the rules to reduce pack friction. The *Your pack* paragraph ("caught with it on, your maximum is only your level"; dropping it mid-fight takes your Action) is gone from Combat, along with "Caught with the pack on" in the four starting examples and the FAQ. Players no longer think about their pack for Fuel. A worn backpack still takes its 3 slots, so it still counts against empty slots for the light-kit die. No longer an open question.
+
 ## Open
 
-- How many Fuel dice does a pack in hand cost?
+- How many Fuel dice does a pack in hand cost? Still open: carrying a pack in hand costing combat dice is a separate rule, and it doesn't exist yet.
 - With no personal cap, what counts as "empty slots" for the light-kit die and Fatigue?
 - Does a Boss's Muster split survive without the twelve?
 - Does treasure that "takes a slot" go on the party list, or in someone's container?

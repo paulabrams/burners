@@ -96,7 +96,9 @@ Your character's Theme and Traits can help back up your approach.
 
 - **Treasure:** gems, jewelry and other small valuables count as coin, by what they are worth. A valuable thing of some size takes a slot. So does a magic item. [[Burners Equipment#Treasure]].
 
-- **Inventory slots:** twelve slots for weapons, armor, gear, and baggage. Big items (a sword, a shield, a backpack) use more than one. What you hold in your hands still takes its slots: a sword in the fist counts the same as a sword on the belt. A **Boss** may split some of the twelve into **Muster slots** (see *Muster*). Pack beasts and mounts you buy to carry or ride sit **off** the twelve — see [[Burners Equipment#Animals and mounts]].
+- **Inventory slots:** twelve slots for weapons, armor, gear, and baggage. Your three freebies (coin purse, shiv, fire starter) ride hidden on your body and take none of them. Weapons and armor are always yours, in your slots; common gear goes on the party inventory. Big items (a sword, a shield, a backpack) use more than one. What you hold in your hands still takes its slots: a sword in the fist counts the same as a sword on the belt. A **Boss** may split some of the twelve into **Muster slots** (see *Muster*). Pack beasts and mounts you buy to carry or ride sit **off** the twelve — see [[Burners Equipment#Animals and mounts]].
+
+- **Party inventory:** one shared list for the whole party, on a single sheet of paper. Anyone can use anything on it. The items are spread across the party; who holds what is decided only when someone falls or sets gear down. It takes none of your twelve slots and has no per-character cap: you can't stash what you couldn't haul. Keeping the list is a table job that rotates between players, the **quartermaster**. See *Starting Gear*.
 
 - **Baggage:** small items can share a slot if they ride in a pouch, quiver, or satchel (1 slot). A backpack (3 slots) holds bedroll, rope, rations, and loot efficiently, but takes ten minutes to unpack.
 
@@ -175,7 +177,7 @@ Your character's Theme and Traits can help back up your approach.
 2. Take up to four Traits under the Approach you just chose. You need not take all four now; gain the rest in play (see *Gaining Traits*).
 3. Roll 1d6 for your HP.
 4. Give your character a name or alias and a short "look" so the table gets to know them.
-5. Take your starting kit, then spend your purse in town.
+5. Take your starting kit, then spend your purse in town. The party writes up its shared starting inventory together (see *Starting Gear*).
 
 Signatures emerge in play. You do not choose them at creation.
 
@@ -252,11 +254,21 @@ Magic schools are Sorcerie Traits, and trained-only. Hold the Trait and the scho
 
 ### Starting Gear
 
-You begin carrying the clothes on your back and a backpack. You also have a small knife, coin purse, and a firestarter somewhere on your person. The purse holds 20 coins. Any more takes slots, or stays stowed in town — see *Coin* in the glossary.
+You begin carrying the clothes on your back and three freebies: a **coin purse**, a **shiv**, and a **fire starter**. They're hidden somewhere on your body and take no slots. They don't count against your twelve, and they aren't on the party's list. The purse holds 20 coins free. Any more takes slots, or stays stowed in town — see *Coin* in the glossary.
 
-Your backpack takes 3 slots and contains: bedroll, waterskin, fifty feet of rope, one week rations, and a tinder box. You can move any of those items to your main inventory slots, but keeping it as a backpack means you can free up 3 slots by dropping it.
+**The party's starting inventory.** Common gear isn't handed out to each of you. The party starts with one shared list, on a single sheet of paper:
 
-Your Approach also brings starting gold and its own kit or standing — see below. Spend what you keep in town from the tables further down; everything you carry ready takes an item slot.
+- a backpack for each Burner, to carry the list
+- a bedroll and a waterskin for each Burner
+- one week of rations for each Burner
+- fifty feet of rope for each Burner
+- a tinder box for each Burner
+
+Anyone can use anything on the list. The gear is spread across the party; who holds what is decided only when someone falls or sets gear down. The list takes none of your twelve slots, and there's no per-character cap on it: you can't stash what you couldn't haul. Pull something off it into your own slots to have it ready. Gear the party buys later goes on the list too, or in someone's slots.
+
+**Quartermaster.** Keeping the list is a table job, and it rotates between players. It isn't a perk of any Approach.
+
+Weapons and armor stay with each of you, in your own slots, never on the party's list. Your Approach also brings starting gold and its own kit or standing — see below. Spend what you keep in town from the tables further down; everything you carry ready takes an item slot.
 
 **Starting kits are for new characters only.** The Veteran purse, Boss loyal retainer, Journeyman free tool, Sorcerer personal spellbook and Arcana — those are creation. When you later put a level into a different Approach, you gain the Approach and its title, not that Approach's starting gold or free kit. A Veteran who becomes a Boss does not wake a loyal retainer. A Boss who takes Sorcerie 1 does not get a free personal spellbook, Arcana, or starting spells — see *New Sorcerer in play* on [[Burners Sorcerie]]: **buy a blank personal spellbook (25 gp)**; costume Arcana 100 gp each if wanted; spells are not for sale as a catalog. Learn from **true writings** (scribe free, time only) or **ask a teacher to teach you something** (**1,000 gp × level** — the teacher chooses the working). A personal spellbook is crib notation for that sorcerer, not a party lesson. Waiting costs more than starting as a Sorcerer because you miss the apprentice kit. Re-split slots on rest when the new Approach needs it (Muster, Sorcerie slots).
 
@@ -266,14 +278,14 @@ Starting gold: 100 gp.
 
 You know arms and armor. You can put together a proper kit, find working steel, and persuade its owner to sell. You carry yourself like a man-at-arms who has protected the realm. Guards recognize a veteran, not a wandering brigand. Your starting gold is the kit you have already earned in service — spend it in town to put that kit on the table.
 
-A sample buy, 53 gp of your hundred, filling all twelve slots:
+A sample buy, 53 gp of your hundred:
 
 - Chain mail (AC 3) — 6 slots, 40 gp
-- Backpack — 3 slots
 - Arming sword — 2 slots, 10 gp
 - Rondel dagger — 1 slot, 3 gp
+- Empty — 3 slots
 
-Mail soaks 3 off every blow. You roll your level plus the sword in your hand: 3 dice. With no empty slots there's no light-kit die. The rondel rides the belt and gives nothing until it's drawn. Mail plus pack leave only three slots for steel, so the heater stays home; carry it instead of the pack and you roll 6. Plate wants a Trait (*plate armor*); field and full plate are rare fitted harness. Full prices: *Weapons, Armor, and Shields* below.
+Mail soaks 3 off every blow. You roll your level plus the sword in your hand, plus a light-kit die for the three empty slots: 4 dice. The rondel rides the belt and gives nothing until it's drawn. Fill those three slots with a heater (6 gp) and you roll 6, with no light-kit die. Plate wants a Trait (*plate armor*); field and full plate are rare fitted harness. Full prices: *Weapons, Armor, and Shields* below.
 
 At Sword 1 you are already a Veteran: two attacks a round. See *Veteran Attacks* under Combat.
 
@@ -296,8 +308,7 @@ You (9 physical):
 
 - Leather (AC 1) — 2 slots, 20 gp
 - Short spear — 3 slots, 3 gp
-- Backpack — 3 slots
-- Empty — 1 slot
+- Empty — 4 slots
 
 Retainer (from your gold):
 
@@ -305,7 +316,7 @@ Retainer (from your gold):
 - Arming sword — 2 slots, 10 gp
 - Heater shield — 3 slots, 6 gp
 
-Your Fuel: level 1, plus 1 Muster die for the retainer's seat — 2 dice. One empty slot gives no light-kit die. The spear isn't Heart gear, so it gives none; a mace or rod would. The retainer rolls its own Fuel when you play it: half level (0) plus its sword and heater — 5 dice. Muster slots hold people, or a rod or mace of command. A leader spends on their people — one purse, and it is yours. Manage, Loyalty, half power, and the rest of Muster live on [[Burners Muster]].
+Your Fuel: level 1, plus 1 Muster die for the retainer's seat, plus a light-kit die for four empty slots — 3 dice. The spear isn't Heart gear, so it gives none; a mace or rod would. The retainer rolls its own Fuel when you play it: half level (0) plus its sword and heater — 5 dice. Muster slots hold people, or a rod or mace of command. A leader spends on their people — one purse, and it is yours. Manage, Loyalty, half power, and the rest of Muster live on [[Burners Muster]].
 
 ### The Starting Journeyman
 
@@ -313,15 +324,14 @@ Starting gold: 60 gp.
 
 A Journeyman is both specialist and jack of all trades. You live in the world and understand it better than anyone else — the road, the woods, the trade, the tavern corner. All twelve slots are physical. Your starting gold is light because apprenticeship already gave you a tool of the trade tied to one of your Traits: a hunting bow with a quiver of arrows, a wood ax, a blacksmith's hammer, thieves' tools, a musical instrument, whatever fits the fiction. Pick that free.
 
-A sample buy after the free tool, 23 gp of your sixty, filling all twelve:
+A sample buy after the free tool, 23 gp of your sixty:
 
 - Hunting bow (free tool) — 2 slots
 - Leather (AC 1) — 2 slots, 20 gp
-- Backpack — 3 slots
 - Dagger — 1 slot, 3 gp
-- Empty — 4 slots
+- Empty — 7 slots
 
-Your Fuel: level 1, plus the hunting bow's 2 in your hands, plus a light-kit die for four empty slots — 4 dice. Light kit, room for the road and what you find on it. Your Craft is how the band endures the wilds (see *The Journeyman's craft*).
+Your Fuel: level 1, plus the hunting bow's 2 in your hands, plus a light-kit die for seven empty slots — 4 dice. Light kit, room for the road and what you find on it. Your Craft is how the band endures the wilds (see *The Journeyman's craft*).
 
 A Canting Journeyman who takes the Canting Trait and walks that road declares 7 physical + 5 kicks — same slot-split rules as Sorcerie slots, different name — but starts with no spells and an empty hand until they learn Canting in play. See *The Canting Journeyman* on [[Burners Sorcerie]].
 
@@ -347,11 +357,10 @@ Sorcerie slots (5):
 Physical (7):
 
 - Leather (AC 1) — 2 slots, 20 gp
-- Backpack — 3 slots
 - Dagger — 1 slot, 3 gp
-- Empty — 1 slot
+- Empty — 4 slots
 
-Your Fuel: level 1, plus the wand's 1 — 2 dice. One empty physical slot gives no light-kit die. A staff (3 slots) would give 4. Sorcerie slots never count as empty. The magic is already yours.
+Your Fuel: level 1, plus the wand's 1, plus a light-kit die for four empty physical slots — 3 dice. A staff (3 slots) would give 5. Sorcerie slots never count as empty. The magic is already yours.
 
 Two of your school's six 1st-level spells are not in your personal spellbook. Those, deeper spells, other schools, and more Arcana are your hunt. Extra costume Arcana runs 100 gp apiece in town; enchanted Arcana stays a find. Found **true writings** you can read let you memorize that one working while they are in reach; scribing into your personal spellbook costs **time**, not 100 gp per spell — the true work remains. The personal spellbook is not a party resource — if you die, it does not teach the next mage. *Read Magic* identifies loot — it is not required to learn. See [[Burners Sorcerie]].
 

@@ -1,6 +1,6 @@
 ---
 title: "Burners — Inventory and Baggage"
-status: proposed. Paul's design; not in the rules yet.
+status: proposed, partly adopted. The shared party inventory, the three freebies, always-stocked torches and the ten-minute access rule are in core (see Adopted); the rest is still proposed.
 ---
 
 # Inventory and Baggage
@@ -62,7 +62,7 @@ These are in the rules now, apart from this proposal. Worth fixing when it goes 
 
 ## Removed
 
-**Worn-pack Fuel cap (Paul, 2026-12-16).** Removed from the rules to reduce pack friction. The *Your pack* paragraph ("caught with it on, your maximum is only your level"; dropping it mid-fight takes your Action) is gone from Combat, along with "Caught with the pack on" in the four starting examples and the FAQ. Players no longer think about their pack for Fuel. A worn backpack still takes its 3 slots, so it still counts against empty slots for the light-kit die. No longer an open question.
+**Worn-pack Fuel cap (Paul, 2026-12-16).** Removed from the rules to reduce pack friction. The *Your pack* paragraph ("caught with it on, your maximum is only your level"; dropping it mid-fight takes your Action) is gone from Combat, along with "Caught with the pack on" in the four starting examples and the FAQ. Players no longer think about their pack for Fuel. Starting backpacks now sit on the party list, not in anyone's slots; a backpack a Burner does carry in their own slots takes 3, and counts against empty slots for the light-kit die like any gear. No longer an open question.
 
 ## Open
 

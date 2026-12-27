@@ -218,11 +218,11 @@ Reaction sets the starting disposition; the Two Steps and Influence carry the sp
 
 A monster is any enemy: Hit Dice, an armor equivalent, attacks, and a way to keep score on it. Its Hit Dice are its level: most humans are 0, most orcs are 1, a veteran higher. Burner-side Fuel economy: [[Burners Principles#Pools, not fixed numbers]].
 
-**Points or Cards.** There are two ways to keep a monster's score, and the players see it either way. **Points** are the default, the old-school way: the module's hit points and the monster's AC, as sharp, raw numbers. **Cards** are the option, coarse and tactile: a public **Monster Stack** of **2 × HD** playing cards, with each blow rounded into cards you throw on the table. We play Cards at our table. Pick one for the campaign, or mix them in one fight: cards for a knot of goblins, points for the troll. Everything in *Monsters at speed* holds for both except how a blow lands: the blow there is the Cards blow, and *Points* below has the other.
+**Points or Cards.** There are two ways to keep a monster's score, both viable, and the players see it either way. **Points** are the default, the old-school way: traditional hit points from the module, and the monster's AC soaking every hit, as sharp, raw numbers. **Cards** are the option, coarse and tactile: hit cards, a public **Monster Stack** of **2 × HD** playing cards, with each blow rounded into cards you throw on the table. We play Cards at our table. Pick one for the campaign, or mix them in one fight: cards for a knot of goblins, points for the troll. *Monsters at speed* holds for both; only the blow differs, in *Points* and *Cards* below.
 
 ### Monsters at speed (preferred Referee mode)
 
-**Monsters have Hit Dice.** Deal each monster a **Monster Stack** of **2 × HD** playing cards. Ignore rank and suit. The stack replaces notepad HP. Players like a fat Fuel pool; you keep the enemy side **small and quotable**.
+**Monsters have Hit Dice.** Keep score on each one with hit points (*Points*) or a Monster Stack of hit cards (*Cards*). Players like a fat Fuel pool; you keep the enemy side **small and quotable**.
 
 **Initiative.** Each distinct enemy group rolls **1d6** every Round Initiative (reroll each round; no declare-before-roll). Shambling / acts last as written — skip the die, go last. Round 1 surprise: a surprised side is dead last that round (Fuel and Actions unchanged). PC Initiative stays the count of 3s and 4s on Fuel — [[Burners Adventure Game#Combat]]. Win the number and the whole Action is theirs then. A Burner may hold any of it for a trigger; when a held attack and a foe's go off together, more weapon slots strikes first, and same slots land together — [[Burners Adventure Game#Combat]].
 
@@ -237,7 +237,7 @@ A monster is any enemy: Hit Dice, an armor equivalent, attacks, and a way to kee
 
 **Grab / constrict.** Printed grab, pincer, coil: see **Constrict** in [[Burners Adventure Game#Combat]].
 
-**Armor.** Every monster has an **armor equivalent** on the same ladder as Burners' armor, natural armor included. Tell the players. Say it the first time steel meets the thing, in the world's words with the number: *"Your blade skids off scales like a mail shirt. AC 3."* Then leave it on the index card by the stack. The players do the math; you flip cards.
+**Armor.** Every monster has an **armor equivalent** on the same ladder as Burners' armor, natural armor included. Tell the players. Say it the first time steel meets the thing, in the world's words with the number: *"Your blade skids off scales like a mail shirt. AC 3."* Then leave it on the index card by the monster. The players do the math.
 
 Take it from the monster's D&D armor class, or just say what it looks like.
 
@@ -249,6 +249,47 @@ Take it from the monster's D&D armor class, or just say what it looks like.
 | 3 | Mail | 5–4 [14–15] | Man-at-arms, ogre, gnoll, troll |
 | 4 | Plate | 3 [16] | Wyvern, white dragon, knight in plate |
 | 5 | Full plate | 2 [17] or better | Giant crab, red dragon, the knight's lord |
+
+**Resistances and Banes.** A monster's stat line can name weapons, tags, or stuff that bite it less or more. Write them down before play so nobody argues them mid-fight, and tell the players the first time one shows, the same as the AC.
+
+- **Resistances:** −2 against what's named, or −4 for what barely touches it. A skeleton resists Cutty weapons (−2), and arrows rattle through its empty ribs (−4).
+- **Bane:** +2. Silver for the werewolf, fire for the troll.
+
+*Skeleton: AC 1, 1 HD (HP 4, or 2 cards). Cutty −2, arrows −4.*
+
+**Tactics:** the right weapon for the foe is the players' call, and they can see the numbers. Hand the big steel to whoever can reach; Block with the shield while it works. A sword against a troll's mail only chips at it, and less in untrained hands.
+
+**Press (optional).** When a quote should bite harder, add one of the Referee's dice to it or bump by fiat — not a Heat Initiative pool.
+
+**Hordes.** Shared group d6 for the knot. Attacks = bodies in reach. One **Monster Stack** (2 × HD cards) per body, or its own hit points with Points; their kit only sets the AC. Fat stacks for solos and named threats.
+
+**Shambling** → act last.
+
+**Full-dice monsters (optional).** Solo duel / demo as a Burner for spend and Defend. **Initiative stays group (or solo) 1d6** — do not switch order to a 3/4 Fuel count. Default is speed mode.
+
+### Points
+
+Traditional hit points, and armor that soaks every hit. This is the default.
+
+**Hit points.** Take the monster's hit points straight from the module. Put them on the index card beside the AC: *Troll · AC 3 · HP 30.*
+
+**One blow, with Points:**
+
+1. Add your weapon's **slots** to the dice you burned. Without the weapon's **Trait**, add only 1 in one hand, or 2 in two hands.
+2. The monster's **AC** soaks that much off every hit.
+3. The rest comes off its hit points. Zero or less bounces.
+
+Resistances and Banes go on the same total: −2 or −4 for what it resists, +2 for its Bane.
+
+**The players keep the count.** Keep a tally of damage beside each monster and let it grow; when the tally reaches the hit points, it drops. Adding beats subtracting, and the card never changes.
+
+*A sword (2 slots) hits a goblin (AC 2, HP 4) with a 3: 3 + 2 − 2 is 3, and the tally reads 3 / 4. A greatsword (4) hits the troll with 5 and 4: 9 + 4 − 3 is 10, and the tally reads 10 / 30. Without the greatsword Trait, the greatsword adds 2, not 4: 9 + 2 − 3 is 8. A dagger (1) hits a knight in full plate (AC 5) with a 4: 4 + 1 − 5 is nothing. Find bigger steel.*
+
+Points run a little faster than Cards for trained hands, and armor counts for more: plate shrugs off small blades. If a solo drops too fast, give it more hit points for the fight.
+
+### Cards
+
+Hit cards: deal each monster a **Monster Stack** of **2 × HD** playing cards. Ignore rank and suit. The stack stands in for hit points, about 5 points of damage to a card.
 
 **One blow, with Cards:**
 
@@ -266,46 +307,11 @@ Take it from the monster's D&D armor class, or just say what it looks like.
 | 15 | 3 | 3 |
 | 16–19 | 4 | 3 |
 
+A resistance or Bane takes the place of the comparison, whatever the weapon's slots: the skeleton's −2 against a Cutty blade stands even when the blade outweighs its AC. A mace still compares as usual, 2 slots against AC 1, +2.
+
 *A sword (2 slots) against a goblin (AC 2): even. A blow of 4 is one card with the sword Trait, and bounces without it. Against a troll (AC 3) the sword is lower: 4 is 2, one card trained, nothing untrained. A greatsword (4) against the troll: 5 and 4 is 9, +2 is 11, three cards.*
 
-**Resistances use the same step.** A monster's stat line can fix the result of the comparison for named weapons, tags, or stuff, whatever their slots. Write them down before play so nobody argues them mid-fight, and tell the players the first time one shows, the same as the AC.
-
-- **Resistances:** always −2 against what's named, or −4 for what barely touches it. A skeleton resists Cutty weapons (−2), and arrows rattle through its empty ribs (−4); a mace still compares as usual, 2 slots against AC 1, +2.
-- **Bane:** always +2. Silver for the werewolf, fire for the troll.
-
-*Skeleton: AC 1, 1 HD (2 cards). Cutty −2, arrows −4.*
-
 **Dead** = stack empty; scoop.
-
-**Tactics:** the right weapon for the foe is the players' call, and they can see the numbers. Hand the big steel to whoever can reach; Block with the shield while it works. A sword against a troll's mail is lower, so even a trained hand only chips at it; untrained, it does nothing.
-
-**Press (optional).** When a quote should bite harder, add one of the Referee's dice to it or bump by fiat — not a Heat Initiative pool.
-
-**Hordes.** Shared group d6 for the knot. Attacks = bodies in reach. One **Monster Stack** (2 × HD cards) per body, or its own hit points with Points; their kit only sets the AC. Fat stacks for solos and named threats.
-
-**Shambling** → act last.
-
-**Full-dice monsters (optional).** Solo duel / demo as a Burner for spend and Defend. **Initiative stays group (or solo) 1d6** — do not switch order to a 3/4 Fuel count. Default is speed mode.
-
-### Points
-
-Points run on the numbers. Initiative, quotes, the armor ladder, resistances, and the Referee's dice are the same as with Cards; only the blow changes.
-
-**Hit points.** Take the monster's hit points straight from the module. Put them on the index card beside the AC: *Troll · AC 3 · HP 30.*
-
-**One blow, with Points:**
-
-1. Add your weapon's **slots** to the dice you burned. Without the weapon's **Trait**, add only 1 in one hand, or 2 in two hands.
-2. The monster's **AC** soaks that much off every hit.
-3. The rest comes off its hit points. Zero or less bounces.
-
-Resistances and Banes go on the same total: −2 or −4 for what it resists, +2 for its Bane.
-
-**The players keep the count.** Keep a tally of damage beside each monster and let it grow; when the tally reaches the hit points, it drops. Adding beats subtracting, and the card never changes.
-
-*A sword (2 slots) hits a goblin (AC 2, HP 4) with a 3: 3 + 2 − 2 is 3, and the tally reads 3 / 4. A greatsword (4) hits the troll with 5 and 4: 9 + 4 − 3 is 10, and the tally reads 10 / 30. Without the greatsword Trait, the greatsword adds 2, not 4: 9 + 2 − 3 is 8. A dagger (1) hits a knight in full plate (AC 5) with a 4: 4 + 1 − 5 is nothing. Find bigger steel.*
-
-Points run a little faster than Cards for trained hands, and armor counts for more: plate shrugs off small blades. If a solo drops too fast, give it more hit points for the fight.
 
 ### The Referee's dice
 

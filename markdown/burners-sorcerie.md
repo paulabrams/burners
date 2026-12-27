@@ -100,14 +100,18 @@ A Sorcerer's craft comes with a kit (the fruit of apprenticeship). At character 
 you **declare 7 physical slots and 5 Sorcerie slots** — twelve total. You may not re-split
 until your first 8-hour sleep; we start fast.
 
-Your **personal spellbook** holds **five known spells**: ***Read Magic*** plus **four
-others** from your school — the fruit of apprenticeship, already taught and already
-written in **crib notation**. The Referee picks them, rolls them, lets you choose, or
-works with you — your table's call. Your **hand size is 5** — all five ready. Count them
-on your fingers when you onboard. You did **not** need *Read Magic* to learn the other
-four; a master taught them. *Read Magic* is in the book because it is useful loot
-literacy, not because it unlocks learning. The personal spellbook is crib notes for
-**you** — it is not a source anyone else can learn a spell from (see *Spellbooks*).
+Every starting Sorcerer had a master. Somewhere in your past, someone took you on and
+taught you magic. (Coming to Sorcerie after first level, you have to find that master in
+play; see *Becoming a Sorcerer later*.)
+
+That master taught you **five spells** in person: *Read Magic* and four others from your
+school. You didn't need *Read Magic* to learn the other four; your master showed you
+each one. The Referee picks them, rolls them, lets you choose, or works them out with
+you. Your **hand size is 5**, so all five are ready.
+
+You carry those five in your **personal spellbook**, written in **crib notes**: your own
+shorthand, made while you learned. They remind you; they can't teach anyone else. No
+one can learn a spell from your book (see *Spellbooks*).
 
 You also start with **one free Arcana** — costume of the craft from the allow-list
 (mundane grade). Extra costume Arcana costs **100 gp apiece** in town; enchanted Arcana
@@ -125,15 +129,24 @@ magic.
 
 ### Becoming a Sorcerer later
 
-When you first reach **Sorcerie 1** in play, you gain the title — you may cast, declare
-**Sorcerie slots**, and Ward. You do **not** gain the apprentice kit: no free personal
-spellbook, no free Arcana, no starting spells. **You must buy a personal spellbook**
+A starting Sorcerer's kit comes from the master in their past. Take up Sorcerie after
+first level and you have no such past to call on: the master has to be found in play.
+
+**With a master.** Find one willing to take you on, and spend enough time with them (the
+Referee says how long, and what they ask in return), and you are apprenticed after all.
+Your master teaches you five spells in person, *Read Magic* and four from their school,
+and you write them into your personal spellbook in crib notes, as a starting Sorcerer
+does. Leave before the teaching is done and you keep only what you were taught.
+
+**Without one.** When you first reach **Sorcerie 1** in play, you gain the title — you may
+cast, declare **Sorcerie slots**, and Ward. You do **not** gain the apprentice kit: no free
+personal spellbook, no free Arcana, no starting spells. **You must buy a personal spellbook**
 (blank, **25 gp**) if you want a deck of your own. Costume Arcana is **100 gp** apiece in
 town if you want it. Spells are not for sale.
 
 That is why waiting costs more than starting as a Sorcerer: the apprentice walks in with
-a personal spellbook, one Arcana, and five ready spells; you pay for the blank book and
-hunt every working.
+a personal spellbook, one Arcana, and five ready spells; without a master, you pay for
+the blank book and hunt every working.
 
 Your hand starts **empty**. Grow the book the same way any Sorcerer does:
 
@@ -152,6 +165,8 @@ working in reach soon after the title turns on.
 Table checklist when someone takes Sorcerie 1 mid-campaign — detail lives in the sections
 above and in *Learning Spells* / *Spellbooks*:
 
+- Found a master and stayed long enough? Five spells taught in person (*Read Magic* + four),
+  in crib notes in your personal spellbook. Otherwise:
 - Blank **personal spellbook** **25 gp** (no apprentice kit)
 - Empty hand until you learn
 - Grow from a **true writing** (scribe **time only**; the true work remains) or **ask a

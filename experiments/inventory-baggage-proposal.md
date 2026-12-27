@@ -1,72 +1,67 @@
 ---
 title: "Burners — Inventory and Baggage"
-status: proposed, partly adopted. The shared party inventory, the three freebies, always-stocked torches and the ten-minute access rule are in core (see Adopted); the rest is still proposed.
+status: proposed, partly adopted. The shared baggage, the three freebies, always-stocked torches and the ten-minute access rule are in core (see Adopted); the rest is still proposed.
 ---
 
 # Inventory and Baggage
 
+I'm adding a baggage system: a party inventory outside your twelve slots.[^containers] Small items aren't limited, bulky items are. Getting at it takes about as long as a backpack used to. Your twelve slots are for things you can grab right away. A belt pouch, a satchel, a backpack or an instrument case is just color for how an item is carried in its slot. It isn't something you carry in a slot, and it does nothing in the rules.
+
+When you camp, you drop the share of the baggage you carried that day onto one big pile, and everyone in camp can get at it. When you muster or break camp, everyone picks up a share again. The shares change from day to day: nobody likes carrying the cooking grease, so it gets passed around, and when someone's hurt, someone else carries their things.
+
+So treat the baggage as abstract. There is one shared list for the whole party, kept however the table likes, and that list is your baggage, your shared party inventory.
+
 ## The problem
 
-Every character keeps twelve slots, and the party's gear gets split twelve ways before anyone needs it. Who carries the rope, the rations, the loot? The table spends time on bookkeeping that only matters when someone falls or drops a pack. Containers muddy it too: a pouch or satchel lets small items "share a slot," and a backpack frees 3 slots when you drop it, so baggage reads as extra room.
+Every character keeps twelve slots, so the table tracks who carries what, and that only matters when someone falls or drops a pack. Containers muddy it too: a pouch, satchel or backpack reads as extra room.
 
 ## Proposed rules
 
-**Party inventory.** The party keeps one shared list, and it fits on a single sheet of paper. Anyone can use anything on it. The items are spread across the party; who holds what is decided only when someone falls or sets gear down.
+**Baggage.** The party's baggage is one shared list. You can keep it on one sheet of paper if you like, since that passes around the table easily, but you don't have to. Anyone can use anything on it. The items are spread across the party. You should probably say who carries each item and write the name beside it. If you don't, for whatever reason, pick at random who has it whenever that needs to be known.
 
-**No slot cap.** There's no per-character slot cap. The limit is: you can't stash what you couldn't haul.
+**Stocking the baggage.** Starting equipment belongs to the party, not to each Burner. When the party starts out in the first session, the baggage gets filled in, by the Referee or freely by the party: three days of food for each person, some water for each person, a length of rope, torches, and other common supplies like those. That's not the full list, just examples. The Referee and the party decide together what the starting baggage holds. It's one list for the whole party. There are no backpacks on it, and nobody starts with one. A new Burner who joins later doesn't get those starting items, and nothing is added to the baggage for them.
 
-**Quartermaster.** Keeping the list is a table job, and it rotates between players. It isn't a perk of an Approach.
+**Assumed in the baggage.** Whatever else the table decides, assume the party starts with these in the baggage, and build on them: bedrolls, a waterskin for each person, three days of rations for each person, and one quill for the party. The rations are what you set out with. Unlike torches, they don't refill.
 
-**Reaching the list.** Getting something off the party inventory takes 10 minutes, and only outside combat.
+**What a Burner starts with.** The only starting items a Burner gets for themselves are the three freebies: a coin purse with 20 coins, a shiv and a fire starter. That's enough: the fire starter does the job of a tinder box, and everything shared is in the baggage. A new Burner joining the party can put a day of food and water in one of their twelve slots if they want that comfort. That's their choice, not a requirement.
 
-**Personal containers.**
+**Outside your slots.** Baggage is tracked separately and takes none of your twelve slots. The only hard limit is on bulky items (see *Bulky*). There's no count for the rest. Use sense: you can't stash what you couldn't haul.
 
-- Belt pouch: 1 slot.
-- Satchel: 2 slots.
-- Backpack: 3 slots.
+**Example: the necklace.** Say you find a necklace. You want to take it, but you have no slot free for it. Before, that meant leaving it behind. Now it goes into the baggage. It doesn't need a slot, and you don't have to explain how you're carrying it, like saying it's around your neck. You can write down who has it, but you don't have to.
 
-Each holds as many slots inside as it costs outside. A container hides or protects what's in it, but it never adds capacity. Identical small items nest in one slot.
+**Bulky.** Anything that would take more than one slot, like a suit of armor, a sword, a shield or a treasure chest, is bulky. Each Burner can carry only one bulky item in the baggage, and it has to be on a named carrier: a bulky item can't sit in the baggage unassigned. Only a mule carries more than one (see *Pack mules*).
 
-Getting something out of a container takes a full action.
+**Pack mules.** A pack mule can carry six bulky items at normal speed, or twelve slowed to half speed, so it's how the party keeps more of them than the Burners can carry themselves. It takes on most of the ordinary baggage too.
 
-**Backpack straps.** A backpack also has 3 strap slots on the outside. Each of its 3 slots can go inside or outside: tied on where you can see it, or packed away where it's protected.
+Someone at the table keeps the baggage list. Call them the quartermaster if you like, and pass the job around. It's a habit, not a rule. A Burner with Heart is a natural fit, since they already keep track of their own people, but it gives them nothing extra and anyone can do it.
 
-**A pack in hand.** Carrying a pack in your hand uses no slots, but it costs you combat dice (Fuel).
+**Reaching the baggage.** If you know the item is on you, it takes 1d6 minutes. If you know it's on a friend, it also takes 1d6 minutes, and the time counts for both of you. If you never said where it is, it takes a Turn (ten minutes). Nothing stops you trying in a fight, but with times like these it's a bad idea.
 
-**A lost pack.** Settle a lost pack's contents with Schrödinger's pack: what was in it isn't fixed until it matters.
+**Lost or separated.** If a Burner is lost or cut off from the group, the baggage items they were carrying go with them, and the rest of the party can't use them until that Burner is back. If you named carriers, you know exactly what's gone. If you didn't, you find out one of two ways. When someone looks for an item, pick at random, and if it falls to the missing Burner, it's with them. Or when you make camp, the quartermaster goes through the whole baggage and you learn everything that's missing. That's no quick check: a full count can take someone hours. Losing a Burner then costs you a random share of the baggage, since any item whose carrier you haven't stated could be on anyone.
 
 **Slots don't grow with level.**
 
 ## What it changes
 
-- [Glossary: Coin through Gear dice](../markdown/burners-adventure-game.md#L95-L107). *Inventory slots* gives each character twelve; the shared list replaces that as the party's limit. *Baggage* says small items share a slot in a pouch, quiver, or satchel, and a backpack takes ten minutes to unpack; under the proposal containers never add room, only identical small items nest, a container takes an action, and the ten minutes belong to the party list.
-- [Starting Gear](../markdown/burners-adventure-game.md#L255-L271). Done: the shared party starting list and the three freebies are in core (see *Adopted* below). Backpacks now sit on the party list; the per-backpack container rules here are still proposed.
-- [Gear dice and Fuel](../markdown/burners-adventure-game.md#L678-L692). The light-kit die and Fatigue count empty personal slots. They need rewording once personal slots come from containers and the party list has no cap. The worn-pack Fuel cap (*Your pack*) is already gone; see *Removed* below.
-- [Sorcerie: Starting Out](../markdown/burners-sorcerie.md#L96-L124) and [Sorcerie Slots and Arcana](../markdown/burners-sorcerie.md#L165-L216). Sorcerers declare 7 physical and 5 Sorcerie slots, and Canting Journeymen 7 physical and 5 kicks, out of the twelve. With no twelve-slot cap, the split needs a new base: what sets hand size if the physical side has no cap?
+- [Glossary: Coin through Gear dice](../markdown/burners-adventure-game.md#L95-L107). *Inventory slots* gives each character twelve, and that stays; the baggage sits outside them and takes none. Core's entry on containers (titled *Baggage* there) says small items share a slot in a pouch, quiver, or satchel, and a backpack takes ten minutes to unpack; under the proposal containers are only fiction and do nothing in the rules, and the time to dig something out belongs to the baggage.
+- [Starting Gear](../markdown/burners-adventure-game.md#L255-L271). Done: the shared starting baggage and the three freebies are in core (see *Adopted* below). Still to change: core's starting list gives a backpack and a set of common gear for each Burner, and the proposal drops that per-Burner list entirely (see *Stocking the baggage*). The three freebies are enough to start with, and the party's baggage is the only shared gear. Bedrolls, waterskins, three days of rations and a quill are the assumed defaults (see *Assumed in the baggage*).
+- [Gear dice and Fuel](../markdown/burners-adventure-game.md#L678-L692). The light-kit die and Fatigue count empty personal slots. Nothing changes there: the twelve stay, and baggage takes none of them. The worn-pack Fuel cap (*Your pack*) is already gone; see *Removed* below.
+- [Sorcerie: Starting Out](../markdown/burners-sorcerie.md#L96-L124) and [Sorcerie Slots and Arcana](../markdown/burners-sorcerie.md#L165-L216). Sorcerers declare 7 physical and 5 Sorcerie slots, and Canting Journeymen 7 physical and 5 kicks, out of the twelve. The twelve stay, so the split stands.
 
 ## Known inconsistencies
 
-These are in the rules now, apart from this proposal. Worth fixing when it goes in.
-
-- **"Your 1s" vs "Your 6s."** [burners-principles.md, line 97](../markdown/burners-principles.md#L97) still says "a 1 burned with an item you have the Trait for adds the item's slots." Core now uses [Your 6s](../markdown/burners-adventure-game.md#L716): a 6 burned on a cast or Ward with an Arcana you have the Trait for may add its slots.
-- **Mail slot count.** Herrick's sheet in burners-campaigns ([lothian/characters/herrick.md, line 19](https://github.com/paulabrams/burners-campaigns/blob/af32df0/lothian/characters/herrick.md#L19)) lists chainmail at 5 slots. Core [says 6](../markdown/burners-adventure-game.md#L283).
-- **Lothian Fuel rule.** [lothian/rules-update-2026-10-15.md, line 9](https://github.com/paulabrams/burners-campaigns/blob/af32df0/lothian/rules-update-2026-10-15.md#L9) still says Fuel is level plus empty slots (up to 4), and weapons and shields add no dice. Core uses gear-in-hand Fuel: level plus the slots of covered weapons, shields, and Arcana, plus one light-kit die.
+- **Access time.** *Reaching the baggage* now takes 1d6 minutes when you know who carries the item, and a Turn (ten minutes) only when you never said where it is. The core [glossary](../markdown/burners-adventure-game.md#L101) and *Adopted* below still say reaching the baggage always takes a Turn, and that this proposal's access rule is in core.
 
 ## Adopted
 
-**Shared party starting inventory (Paul, 2026-12-16).** Now in core ([Starting Gear](../markdown/burners-adventure-game.md#L255-L271), [glossary](../markdown/burners-adventure-game.md#L99-L101)): the party starts with one shared list on a single sheet in place of per-character backpacks of common gear. Anyone can use it, it's spread across the party, it has no per-character cap beyond "you can't stash what you couldn't haul," and the quartermaster rotates. The rest of this proposal is still proposed.
+**Shared starting baggage (Paul, 2026-12-16).** Now in core ([Starting Gear](../markdown/burners-adventure-game.md#L255-L271), [glossary](../markdown/burners-adventure-game.md#L99-L101)): the party starts with its baggage as one shared list (on one sheet of paper if you like, but that's optional) in place of per-character backpacks of common gear. Anyone can use it, it's spread across the party, it takes none of anyone's twelve slots, and it's limited by "you can't stash what you couldn't haul." The rest of this proposal is still proposed.
 
-**Three freebies (Paul, 2026-12-16).** Each character has a coin purse (20 coins free), a shiv, and a fire starter, hidden on the body. They take no slots and are neither in the personal slot count nor on the party list. Weapons and armor stay with each character.
+**Three freebies (Paul, 2026-12-16).** Each character has a coin purse (20 coins free), a shiv, and a fire starter, hidden on the body. They take no slots and are neither in the personal slot count nor in the baggage.
 
-**Always stocked with torches (Paul, 2026-12-16).** Now in core: as long as you can reach the party inventory, you never run out of torches, because you're Burners and always resupplying it. Reaching the party inventory takes a Turn (ten minutes), never in combat, so this proposal's access rule is in core too. Cut off from it, you have only what you carry.
+**Always stocked with torches (Paul, 2026-12-16).** Now in core: as long as you can reach the baggage, you never run out of torches, because you're Burners and always resupplying it. Reaching the baggage takes a Turn (ten minutes), never in combat, so this proposal's access rule is in core too. Cut off from it, you have only what you carry.
 
 ## Removed
 
-**Worn-pack Fuel cap (Paul, 2026-12-16).** Removed from the rules to reduce pack friction. The *Your pack* paragraph ("caught with it on, your maximum is only your level"; dropping it mid-fight takes your Action) is gone from Combat, along with "Caught with the pack on" in the four starting examples and the FAQ. Players no longer think about their pack for Fuel. Starting backpacks now sit on the party list, not in anyone's slots; a backpack a Burner does carry in their own slots takes 3, and counts against empty slots for the light-kit die like any gear. No longer an open question.
+**Worn-pack Fuel cap (Paul, 2026-12-16).** Removed from the rules to reduce pack friction. The *Your pack* paragraph ("caught with it on, your maximum is only your level"; dropping it mid-fight takes your Action) is gone from Combat, along with "Caught with the pack on" in the four starting examples and the FAQ. Players no longer think about their pack for Fuel. Starting backpacks sit in no one's slots (core lists them in the baggage, and this proposal drops them altogether). No longer an open question.
 
-## Open
-
-- How many Fuel dice does a pack in hand cost? Still open: carrying a pack in hand costing combat dice is a separate rule, and it doesn't exist yet.
-- With no personal cap, what counts as "empty slots" for the light-kit die and Fatigue?
-- Does a Boss's Muster split survive without the twelve?
-- Does treasure that "takes a slot" go on the party list, or in someone's container?
+[^containers]: You might use a container for these if you want to, but you're not obligated to.

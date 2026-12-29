@@ -620,7 +620,7 @@ this chapter, the spell list, or the Referee says otherwise. Where a spell's eff
 mesh with combat:
 
 - **HP and damage** that target a **Burner** come off HP (physical effects: Defend first, then leftover, AC soaks). Against a **monster** at Referee speed, convert overrun to **Hits** on the
-  face-down / face-up Monster Stack — see [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]] and
+  Monster Stack — see [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]] and
   [[Burners Principles#Harm and effect are separate lanes]].
 - **Hostile magic** is opposed with **Defend** — Fuel dice vs the caster's cast total. A
   hostile cast where no fight is yet underway still rolls initiative — unless the fiction

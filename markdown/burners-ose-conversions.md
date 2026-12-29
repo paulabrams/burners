@@ -55,61 +55,61 @@ For fractional or special HD, **prefer the monster's printed XP** or the full OS
 
 | OSE                      | Burners                                                                                                                                                                                          |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **HD**                   | Level, 1:1. **Monster Stack** = **2 × HD** playing cards (face-down closed / face-up open). |
-| **HP**                   | With Points (the default), as printed, straight off the page — see [[Burners Referee Guide#Points]]. With Cards, not used: the stack replaces it. |
+| **HD**                   | Level, 1:1. **Monster Stack**: usually **2 cards per HD**, **soft** (face-down) for bare hide, **hard** (face-up) for armor like chain, and one of each (or 2 soft) for leather. Plate, or a resistance to non-magic weapons, is 3 or 4 hard per HD. A hard card on top takes 1 card off the blow. |
+| **HP**                   | With Points (the default), as printed, straight off the page — see [[Burners Referee Guide#Points]]. With a Monster Stack, not used: the stack replaces it. |
 | **XP**                   | Award when overcome — **XP by HD** from the table in *XP Awards* (a 1 HD skeleton = 10; HD 2 = 20). Use the module's printed award if given.                                                     |
-| **AC**                   | Hint for the **face mix** only — soft kit → some face-down; shell/plate → mostly face-down; naked/sushi → all face-up. Suggest a **right tool** fiction (poleax, slicing, silver…) players may claim for the extra Fuel die. |
-| **Damage die**           | Quote weight for Referee speed attacks (d6 → quote 3, etc.) — see [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]]. |
+| **AC**                   | With a Monster Stack, a hint for how many cards are hard: little or none → none; leather → half, or none; chain → all; plate → all, and 3 per HD. Suggest a **right tool** fiction (poleax, slicing, silver…) players may claim for the extra Fuel die. |
+| **Damage die**           | Roll a d6 per attack, 2d6 for a printed d10 or more, or 3d6 for something truly huge — see [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]]. |
 | **Saves**                | Deleted — route the *ability* through the Defend Router                                                                                                                                          |
 | **Morale**               | As written                                                                                                                                                                                       |
 | **THAC0 / attack bonus** | Deleted — there are no to-hit rolls                                                                                                                                         |
 
-### 2 × HD Monster Stack (face mix)
+### The Monster Stack (soft and hard cards)
 
 See [[Burners Principles#Armor soaks; monsters use Monster Stacks]] and [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]]. **Monsters do not use PC Armor Class.**
 
 **Referee speed (preferred):**
 
-1. Deal **2 × HD** playing cards onto the table.
-2. Paint the **face mix**: naked/sushi/no kit → **all face-up**; soft kit (leather, shield) → **some face-down**; mail/heavier → more face-down; true shell/plate/scales → **mostly or all face-down**. Soft armor **adds face-downs into the mix** — not a flat soak outside the budget.
-3. Hard shell/plate / sushi often suggests a **right tool** (poleax, slicing, silver…) — claiming it lets a player burn **one extra Fuel** into the blow. Hits are always ⌈damage ÷ 5⌉; closed → **−1**, always, while any face-down remains.
+1. Deal **2 cards per HD**, each **soft** (face-down, unarmored) or **hard** (face-up, armored). Plate, or resisting non-magic weapons, is **3 hard per HD**; both, **4**. It's the Referee's call, and these are starting points: a mook might get just 1, a boss 6.
+2. **Mix them** to suit the monster: naked/sushi/no kit → **all soft**; leather → **half and half**, or all soft; chain → **all hard**; true shell/plate/scales → **all hard, 3 per HD**. *A 5 HD troll: 10 hard. A 5 HD dragon: 15 hard.*
+3. Hard shell/plate / sushi often suggests a **right tool** (poleax, slicing, silver…) — claiming it lets a player burn **one extra Fuel** into the blow. Hits are always ⌈damage ÷ 5⌉; closed → **−1**, always, when the top card is hard.
 
 Do **not** invent a tiny soak “just because the book had AC.” AC 1–2 as flat damage reduction was a **Referee math tax** — players never changed tactics for it.
 
-Worked: **orc in leather** HD 1 → **1 down / 1 up**. **Wolf / naked tough** → **all face-up** (2 × HD). **Wet Devil** HD 8 → **16 face-up**. **Giant crab** HD 3 → **6 face-down**; poleax as right tool. **Knight in plate** → heavy face-down in 2 × HD; magic or pollaxe as right tool. **Dragon** → mostly face-down; name fire / soft underbelly / etc.
+Worked: **orc in leather** HD 1 → **1 soft, 1 hard**; in chain, **2 hard**. **Wolf / naked tough** → **all soft** (2 per HD). **Wet Devil** HD 8 → **16 soft**. **Giant crab** HD 3 → **9 hard**; poleax as right tool. **Knight in plate** → all hard, 3 per HD; magic or pollaxe as right tool. **Dragon** → all hard, 3 per HD; name fire / soft underbelly / etc.
 
-When a PC **loots** a suit of armor off a foe, that kit becomes ordinary Burners AC for the wearer — the monster’s face-down cards were the table paint, not PC AC.
+When a PC **loots** a suit of armor off a foe, that kit becomes ordinary Burners AC for the wearer — the monster’s hard cards were the table paint, not PC AC.
 
-### The Damage Die → quotes (and optional full-dice)
+### The Damage Die → d6, 2d6 or 3d6 (and optional full-dice)
 
-Preferred Referee play is **scene Heat + free quoted attacks** — no free monster Defend — [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]]. The OSE damage die sets **quote weight** (and optional full-dice ports when you run a foe like a PC). Initiative is the group **1d6**, not Heat.
+Preferred Referee play is **scene Heat + rolled attacks** — no free monster Defend — [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]]. The OSE damage die sets **how many d6s you roll** (and optional full-dice ports when you run a foe like a PC). Initiative is the group **1d6**, not Heat.
 
-**Quote from the die (preferred):**
+**Roll by the die (preferred):**
 
-| OSE damage die | Quote (rough) |
-| -------------- | ------------: |
-| 1d4            | **2** |
-| 1d6            | **2** or **3** |
-| 1d8            | **4** |
-| 1d10           | **5** |
-| 1d12, 2d6+     | **5** (or two quotes) |
+| OSE damage die | Roll |
+| -------------- | ---: |
+| 1d4 to 1d8     | **1d6** |
+| 1d10 or more   | **2d6** |
+| Truly huge (a dragon, a kraken), whatever it prints | **3d6** |
+
+A 6 Sparks: roll one more d6, and either add it to the damage or use it for a special effect.
 
 **Optional full-dice ports** (named foes you want to burn Fuel like a Burner): treat the damage die as weapon slots for blow weight — 1d4 → 1 slot, 1d6 → 2, 1d8 → 3, etc. — and roll a Fuel pool. See [[Burners Arms and Armor]]. Most nights, don't.
 
-**Natural attacks** are quotes (or weapon slots on a full-dice port), not Fuel.
+**Natural attacks** roll the same dice (or weapon slots on a full-dice port), not Fuel.
 
 **Initiative:** each distinct foe group rolls **1d6** every Round Initiative (same as [[Burners Adventure Game#Combat]]). Heat is unpaid Risk, not the Initiative dish. Optional full-dice foes may roll a Fuel pool like a Burner — label that choice at the table. Fiction tempo still holds:
 
 - **Shambling** *(the sluggish dead, oozes, rooted things)*: **acts last**, skip the d6.
 - **A living spear** *(cobra, ambush-hunter)*: acts at the **top of the order**, skip the d6.
 
-**Charge** *(a beast closing at a run — where OSE pounce/leap riders convert)*: a situational bump the Referee adds to the quote — as any situation can bump a blow (see [[Burners Adventure Game]]). **Shambling** things never get it.
+**Charge** *(a beast closing at a run — where OSE pounce/leap riders convert)*: a situational bump the Referee adds to the roll — as any situation can bump a blow (see [[Burners Adventure Game]]). **Shambling** things never get it.
 
 **Receive a Charge** *(maneuver — a braced longer weapon, and you must see it coming)*: your thrust strikes **first**, before the rush lands, and the charger's rush adds to *your* blow instead. If it survives and presses in, its attack resolves as normal.
 
-**Multi-attack routines** (claw/claw/bite): the Referee sets how many **quotes** the creature throws (a wolf bites once, a bear claws twice, a hydra strikes per head), each defended separately. Spread them across several characters, or land them all on one.
+**Multi-attack routines** (claw/claw/bite): the Referee sets how many **attacks** the creature makes (a wolf bites once, a bear claws twice, a hydra strikes per head), each defended separately. Spread them across several characters, or land them all on one.
 
-**Spellcasting monsters:** convert their list through the Spells section, or skip the list and quote each casting as a blow or a telegraph. A dragon does not need a spellbook; it needs a Breath telegraph and two good tricks. Wizard-type foes and libraries: leave **true writings** — each **one named 1st**, school labeled — see *Enemy true writings* on [[Burners Referee Guide]].
+**Spellcasting monsters:** convert their list through the Spells section, or skip the list and run each casting as a blow or a telegraph. A dragon does not need a spellbook; it needs a Breath telegraph and two good tricks. Wizard-type foes and libraries: leave **true writings** — each **one named 1st**, school labeled — see *Enemy true writings* on [[Burners Referee Guide]].
 
 ### The Defend Router
 
@@ -145,9 +145,9 @@ See [[Burners Principles#Armor soaks; monsters use Monster Stacks]].
 
 | OSE says               | Burners                                                                                         | The feel                                                                                                |
 | ---------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Silver or magic to hit | Heavy **face-down** in the 2 × HD mix; players may claim silver/magic as the right tool (one extra Fuel into the blow) | *Resistant.* Everyone eats the −1 while face-down stands; the smart play is the claim. |
+| Silver or magic to hit | **3 hard cards per HD**, or 4 with armor like plate. An enchanted weapon has its free die; players may claim silver/magic as the right tool (one extra Fuel into the blow) | *Resistant.* Ordinary steel chips at the hard cards; the extra die from silver or magic cracks them. |
 | +1 or better to hit    | Same; right-tool fiction = legendary blade or stated weakness                                 | *Unearthly.* Mortal steel is folklore; the right edge makes it mortal.                       |
-| +2/+3 or better to hit | Same — the right tool may need *discovery*, or a fiction gate (*phylactery*)              | *A puzzle wearing a stack.* Not a bigger soak number.                                              |
+| +2/+3 or better to hit | **4 hard cards per HD** — the right tool may need *discovery*, or a fiction gate (*phylactery*)              | *A puzzle wearing a stack.* Not a bigger soak number.                                              |
 
 The **right tool** is a **player claim** (fiction + one extra Fuel burned into the blow), not a Ref auto-switch — see [[Burners Principles#Armor soaks; monsters use Monster Stacks]]. Same spirit as a Bane-forged weapon (see [[Burners Arms and Armor]]).
 
@@ -163,7 +163,7 @@ They sense the living; they do not rely on natural senses.
 
 **Grab, constrict, swallow, rake-and-hold:** **Constrict** in [[Burners Adventure Game#Combat]].
 
-Keep every other printed special (gaseous form, regeneration, charm, paralysis, disease, silver/magic to hit). Silver/magic to hit is face-down + right tool, above.
+Keep every other printed special (gaseous form, regeneration, charm, paralysis, disease, silver/magic to hit). Silver/magic to hit is hard cards + right tool, above.
 
 **Mobs vs. the unearthly:** see [[Burners Principles#Armor soaks; monsters use Monster Stacks]].
 
@@ -183,13 +183,13 @@ A module check splits two ways. A trained or skilled attempt — thief skills, f
 
 Stuck doors, thief skills, foraging, listening at doors — all this table. A trained Approach shifts the odds; that is the point of being a Burner.
 
-**Traps and environmental damage** — see [[Burners Principles#Pools, not fixed numbers]] (*Traps*). Average the module die to flat Damage; detect or eat.
+**Traps and environmental damage** — see [[Burners Principles#Pools, not fixed numbers]] (*Traps*). Roll the module's die; detect or eat.
 
 **Worked in the margin — the OSE zombie** (AC 8 [11] · HD 2 (9hp) · 1 × weapon, 1d8 · Morale 12):
 
-> **Zombie.** HD 2 → **4 face-up** (AC 8 → no kit, all-up sushi) · Heat dish for the side · **Shambling** — acts last · Morale 12 as written · **XP 20**. Quote fists as heavy (**4**).
+> **Zombie.** HD 2 → **4 soft** (AC 8 → no kit, all sushi) · Heat dish for the side · **Shambling** — acts last · Morale 12 as written · **XP 20**. Fists (1d8) roll **1d6**.
 
-Read straight off the printed block — 2 × HD cards (face mix), Heat, right-tool-if-any, tempo, Morale.
+Read straight off the printed block — cards by HD (soft and hard), Heat, right-tool-if-any, tempo, Morale.
 
 ---
 
@@ -222,9 +222,9 @@ Potions, rings, and wondrous items stay as written above. Do not raise AC or siz
 
 - **Lethality is comparable** — B/X at low levels is brutal and Burners characters are lean. Large mobs can spike past any defend; use swarm splitting and chokepoints.
 - **Foreshadowing is mechanical** — see [[Burners Principles#Heat is collateral]].
-- **Solo bosses** need enough face-down (and face-up) in 2 × HD to survive the party's first-round burst, or they die before their first telegraph.
+- **Solo bosses** need enough cards, soft and hard, to survive the party's first-round burst, or they die before their first telegraph.
 - **Don't double-count dread** — see [[Burners Principles#Heat is collateral]].
 
 ---
 
-> *Read the stat block once, write it in the margin — 2 × HD cards (face mix), Heat, right-tool-if-any, XP by HD — route the saves through Defend, and run it.*
+> *Read the stat block once, write it in the margin — cards by HD (soft and hard), Heat, right-tool-if-any, XP by HD — route the saves through Defend, and run it.*

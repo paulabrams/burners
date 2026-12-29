@@ -28,7 +28,7 @@ Player skill decides whether the world bends; your Approach decides only how muc
 Burners has no save-or-die. Endurance is **Defend** — a graded contest, not a gate you pass or fail.
 
 - **Out of combat**, a hazard is **`2d6 +` the fitting Approach** against the Referee's Risk. You may soften the bite, bear it whole, or dodge it clean — but the outcome is a matter of degree, not a single on/off switch.
-- **In combat**, blows land. You **burn Fuel dice** and cut the blow by their faces. Leftover, armor soaks; anything still left comes off HP. Defend, Cover, Block, Counterattack — full rules in [[Burners Adventure Game]] — are ways to answer a blow, not a roll that erases the hit. Monsters take damage on their **Monster Stack** (2 × HD cards) — face-down first, then face-up (Referee speed).
+- **In combat**, blows land. You **burn Fuel dice** and cut the blow by their faces. Leftover, armor soaks; anything still left comes off HP. Defend, Cover, Block, Counterattack — full rules in [[Burners Adventure Game]] — are ways to answer a blow, not a roll that erases the hit. Monsters take damage on their **Monster Stack** of cards, from the top (Referee speed).
 - **Hostile magic** uses the same Fuel economy as steel. The caster's **cast total** (sum of faces spent to cast) opposes your **defense total** (sum of faces you commit). Partial defense means partial effect: **overrun** = cast − defense, applied as harm to HP *or* as the spell's hold — never both. There is no "save for half" — you defended as well as your dice allowed.
 
 A binary save asks *did you avoid it?* Burners asks *how much did you stop, and what is left?*
@@ -47,7 +47,7 @@ kill you — not a single failed save, not the passage of time alone.
 
 Steel and sorcery share the same pool. The danger is the turn you are winded with workings still flying.
 
-**Taking foes out (Referee speed):** monsters get **2 × HD** playing cards (**face-down** closed / **face-up** open). Soft kit paints more face-down; naked/sushi stay all face-up. **Hits = ⌈damage ÷ 5⌉** always; closed → **−1**, always (armor is one card of soak). The **right tool** lets the player burn one extra Fuel into the blow. **Cracked!** = last face-down gone (signal; the −1 ends). **Dead** when the stack is empty. No free Defend; no negative band. [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]].
+**Taking foes out (Referee speed):** monsters get **2 cards per HD**, each **soft** (**face-down**, open) or **hard** (**face-up**, closed). Bare hide is 2 soft, leather is 1 soft and 1 hard (or 2 soft), chain is 2 hard. Plate, or resisting non-magic weapons, is 3 hard per HD; both, 4. These are starting points; it's the Referee's call. **Hits = ⌈damage ÷ 5⌉** always; top card closed → **−1**, always (armor is one card of soak). The **right tool** lets the player burn one extra Fuel into the blow. **Cracked!** = last hard card gone (signal; the −1 ends). **Dead** when the stack is empty. No free Defend; no negative band. [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]].
 
 ---
 
@@ -68,7 +68,7 @@ Death lands after the fight — **unhelped Wound**, **failed Craft survival**, o
 **Heat** is the crew's shared bank of **collateral** — unpaid Risk that will come back to bite. Approach-roll shortfalls are always Heat. The Referee spends it as the mess the job is making, and may convert Heat into HP when the bite is on a body.
 
 - Heat is **never a damage buffer in a fight**; blows land on HP, not Heat. Conversion is for out-of-combat Heat the Referee spends that way.
-- Heat is **not** monster Initiative — foes use a **group 1d6** (see [[Burners Adventure Game#Combat]]). Optional press is separate. **Don't double-count dread:** the creature's Monster Stack and weapon quotes are its own; Heat prices only the situation — the dark, the alarm, the flanking.
+- Heat is **not** monster Initiative — foes use a **group 1d6** (see [[Burners Adventure Game#Combat]]). **Don't double-count dread:** the creature's Monster Stack and attacks are its own; Heat prices only the situation — the dark, the alarm, the flanking.
 - Module foreshadowing is mechanical: boxed danger is a **Heat raise**; rooms that let the party prepare are Heat reductions waiting to be claimed.
 - When the party splits, each live scene runs its own Heat.
 
@@ -106,7 +106,7 @@ In combat, only **Sword** answers. The diplomat, locksmith, and archmage are bod
 
 ## Pools, not fixed numbers
 
-**Preferred (Referee speed):** each enemy group rolls **1d6** for Initiative every round. Attacks are **free quotes**. Durability is the public **Monster Stack** (2 × HD cards, face-down / face-up) — see [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]]. Burners still roll fat Fuel pools (Initiative = count of 3s and 4s) and burn faces to attack and Defend. Round 1 surprise puts a surprised side dead last — no lost turns.
+**Preferred (Referee speed):** each enemy group rolls **1d6** for Initiative every round. Attacks **roll a d6**, 2d6 for something large, or 3d6 for something truly huge. Durability is the public **Monster Stack** (2 cards per HD, each soft or hard) — see [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]]. Burners still roll fat Fuel pools (Initiative = count of 3s and 4s) and burn faces to attack and Defend. Round 1 surprise puts a surprised side dead last — no lost turns.
 
 **Optional (full-dice foes):** run a named foe like a character — Fuel pool, burn to attack and Defend — when you want the slow fight. **Order stays a group/solo 1d6**, not a 3/4 Fuel count. Most nights, don't.
 
@@ -114,7 +114,7 @@ Spells work the same way for casters: cast at least SL Fuel dice; the **cast tot
 
 When porting material that prints a flat damage number (a trap, a breath quoted in hp), convert by the die or treat it as a telegraphed area effect — never paste a legacy save and a legacy damage line and call it done.
 
-**Traps** have no pool: flat Damage from the die average. Defend with Fuel if you have dice up; take it whole if you don't. A trap is **detect or eat** — scouting buys the telegraph.
+**Traps** have no pool: roll the damage die as printed. Defend with Fuel if you have dice up; take it whole if you don't. A trap is **detect or eat** — scouting buys the telegraph.
 
 ---
 
@@ -122,11 +122,11 @@ When porting material that prints a flat damage number (a trap, a breath quoted 
 
 **Armor (AC)** is what a Burner wears — a flat soak subtracted from leftover after Defend, before HP. It never enters the exchange as a die.
 
-**Monsters do not use PC AC.** Deal **2 × HD** playing cards (Referee speed): **face-down** (closed / armored), **face-up** (open / meat). Soft kit **adds face-downs into the mix**; naked / sushi / tough hide with no kit stay **all face-up**. True shell/plate → mostly or all face-down. See [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]] and [[Burners OSE Conversions]].
+**Monsters do not use PC AC.** Deal **2 playing cards per HD** (Referee speed), each **soft**, **face-down** (open / meat), or **hard**, **face-up** (closed / armored). Bare hide is 2 soft, leather is 1 soft and 1 hard (or 2 soft), chain is 2 hard. Plate, or resisting non-magic weapons, is 3 hard per HD; both, 4. These are starting points; it's the Referee's call. Partly armored monsters **mix them**; naked / sushi / tough hide with no kit stay **all soft**. True shell/plate → all hard. See [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]] and [[Burners OSE Conversions]].
 
-**Pop face-down first.** Hits always ⌈damage ÷ 5⌉; closed → −1, always — armor is one card of soak. The **right tool** (*slice the sushi*, *poleax the shell*) lets the player burn **one extra Fuel** into the blow — a deeper cut, not a waiver. No locked gate — the claim is theirs.
+**Play against the top card.** Hard usually goes on top, but the Referee can stack them in any order. Hits always ⌈damage ÷ 5⌉; top card closed → −1, always — armor is one card of soak. The **right tool** (*slice the sushi*, *poleax the shell*) lets the player burn **one extra Fuel** into the blow — a deeper cut, not a waiver. No locked gate — the claim is theirs.
 
-Twenty militia hacking a plated crab each bounce or chip face-down cards while it kills them. That is correct; it is why the village hired Burners.
+Twenty militia hacking a plated crab each bounce or chip hard cards while it kills them. That is correct; it is why the village hired Burners.
 
 **No plusses on sums.** A +n from another game never becomes a bonus added to a roll total. It becomes **enchanted** arms or armor — see [[Burners Referee Magic Items]].
 
@@ -136,7 +136,7 @@ Twenty militia hacking a plated crab each bounce or chip face-down cards while i
 
 When a hostile working overruns your defense:
 
-- **Damage:** Defend a **physical** manifestation — conjured blade, stone shards, dodgeable cone — then leftover, a Burner's AC soaks, rest to HP 1:1. **Non-physical** workings ignore AC. Monsters take it face-down then face-up (Referee speed).
+- **Damage:** Defend a **physical** manifestation — conjured blade, stone shards, dodgeable cone — then leftover, a Burner's AC soaks, rest to HP 1:1. **Non-physical** workings ignore AC. Monsters take it off the top of the stack (Referee speed).
 - **Control** (charm, sleep, fear, command…) never chips HP. Fully defended: nothing. Defense fell short: the working takes hold — full or partial per the spell and the overrun (Referee's call on edge cases). Recover when the working ends or is broken.
 
 Never both harm and hold from the same working on the same target. OSE *save for half* does not port.
@@ -161,7 +161,7 @@ Death comes from **failed survival** (after a fight, after Midnight, or after a 
 
 ## Telegraph the unwinnable
 
-A **monster** area effect — dragon breath, a collapsing ceiling — is often the blow you cannot slip as an ordinary Fuel Defend against a cast total. The Referee telegraphs it ("its chest glows") so cover, eating the quoted damage, or (if the breath is **hostile magic**) a Sorcerer's **Ward** is a **choice**, not a gotcha. Mundane cones and collapsing stone are not Warded.
+A **monster** area effect — dragon breath, a collapsing ceiling — is often the blow you cannot slip as an ordinary Fuel Defend against a cast total. The Referee telegraphs it ("its chest glows") so cover, eating the damage, or (if the breath is **hostile magic**) a Sorcerer's **Ward** is a **choice**, not a gotcha. Mundane cones and collapsing stone are not Warded.
 
 A **spell** cone or burst uses **Defend** and overrun like any other hostile working.
 
@@ -189,13 +189,13 @@ Every die, save, check, and bonus from another game is a **pointer** to a Burner
 | Save vs. breath (monster) | **Area effect** — telegraph, ward, cover, or eat it |
 | Save vs. poison | **Defend** (Craft) to avoid; **lingering Cost** once it lands |
 | To-hit / THAC0 | Deleted — the pool carries the attack |
-| Magic weapon to hit | Face-down cards; players claim the **right tool** for the extra die |
+| Magic weapon to hit | Hard cards; players claim the **right tool** for the extra die |
 | +n weapon or armor | Enchanted: one free die a round when used, minor powers |
 | XP for magic items | 0 XP — the item is the reward |
 | XP for monster parts | 0 XP — purse or kit; see [[Burners Experience#Part out]] |
 | XP for treasure on return | Credited at the deed, found or not; see [[Burners Experience#The deed pays]] |
 
-The full OSE routing tables live in [[Burners OSE Conversions]]. Read a stat block once, write the margin note — 2 × HD cards (face mix), Heat dish, right-tool-if-any — and run it.
+The full OSE routing tables live in [[Burners OSE Conversions]]. Read a stat block once, write the margin note — cards by HD (soft and hard), Heat dish, right-tool-if-any — and run it.
 
 ---
 
@@ -203,7 +203,7 @@ The full OSE routing tables live in [[Burners OSE Conversions]]. Read a stat blo
 
 - **Read the moment.** Is the world bending to a clever plan, or is there a price? Pick the engine.
 - **Spend dice.** Defense is a resource decision, not a permission check.
-- **Name the harm.** Face-down cards and weaknesses are fiction first; players claim the right tool for the extra die.
+- **Name the harm.** Hard cards and weaknesses are fiction first; players claim the right tool for the extra die.
 - **No gotchas.** Face-up Fuel, announced Heat, telegraphed threats — warn before a sharp rule bites (a shot through a friend with no 6), then honor the choice.
 - **Telegraph the big hits.** Dragon breath and collapsing ceilings are choices, not surprises sprung cold.
 - **Let the dread work.** Lingering Costs and wound severity do the horror; the Referee does not re-roll every round.

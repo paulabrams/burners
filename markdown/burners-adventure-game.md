@@ -167,7 +167,7 @@ Your character's Theme and Traits can help back up your approach.
 
 ### Monsters
 
-- **Monster:** an enemy, with an armor equivalent the Referee tells you (a goblin as gambeson, AC 2; a troll as mail, AC 3) and either hit points or a stack of cards, out in the open. With **Points**, the default, add your weapon's slots to your dice (only 1 in one hand or 2 in two hands without the Trait); its AC soaks that much off every hit, and the rest goes on its tally until the tally reaches its hit points. With **Cards**, compare your weapon's slots to its AC: higher, +2 damage; equal, nothing; lower, −2. Divide by 5, rounding up if you have the weapon's Trait and down if you don't, and that many cards come off. Some foes have resistances to certain weapons (always −2, or −4) or a Bane (always +2); the Referee tells you when it shows. Full procedure: [[Burners Referee Guide#Building and Running Monsters]].
+- **Monster:** an enemy, with an armor equivalent the Referee tells you (a goblin as gambeson, AC 2; a troll as mail, AC 3) and either hit points or a stack of cards, out in the open. With **Points**, the default, add your weapon's slots to your dice (only 1 in one hand or 2 in two hands without the Trait); its AC soaks that much off every hit, and the rest goes on its tally until the tally reaches its hit points. With a **Monster Stack**, the monster is a stack of cards, soft (face-down) and hard (face-up). Play them as they lie. Divide your damage by 5, rounding up if you have the weapon's Trait and down if you don't, and that many cards come off the top. If the top card is hard when you strike, your blow loses one card. When the stack is gone, so is the monster. Some foes have a Bane (+2 damage) or, with Points, resistances to certain weapons (−2 or −4); the Referee tells you when it shows. When it hits you, the Referee rolls a d6 for damage, 2d6 for something large, or 3d6 for something truly huge. A 6 Sparks: one more d6, for more damage or a special effect. Full procedure: [[Burners Referee Guide#Building and Running Monsters]].
 
 ---
 
@@ -666,7 +666,7 @@ Helped, you make a **survival check**: **`2d6 + Craft` vs total wound severity**
 
 The danger is the Wound. Every one is a Shock Check in the fight and a survival check after. Cover downed friends. Reach full HP and you are whole again.
 
-*The crew fights an ogre in a working scene.  Aldric (Sword 1, 4 HP, chain mail AC 3, arming sword, buckler) rolls Initiative. His sword (2) and buckler (1) give three dice, and his level one more, so his Fuel maximum is four. He rolls 6, 4, 3, 1. Two show 3 or 4, so his Initiative is 2. The ogre's group rolls **1d6** = **2**. Aldric matches it, so he goes before the ogre. On his turn a Veteran gets two attacks. With a one-handed sword (2 slots) each is a single die. He burns the 4 at the ogre and holds his second attack to Block. The ogre wears hides, as leather (AC 1); his sword's 2 slots beat it, so +2: 4 + 2 is 6, two cards off the ogre's Monster Stack (HD 4 → 8 cards). Then the ogre's club comes: free quote **5**, pressed with a 5 from the Referee's dice for **10**. Aldric spends his held attack to Block. He burns the 6, and he has the Trait for his sword (Parrying, 2 slots) and his buckler (1 slot), so they take 3 more off: 10 − 6 − 3 = 1, and his mail soaks it. The 6 Sparks, so he Fuels a Counterattack with the 3: 3 + 2 is 5, one more card. He keeps the 1, and the next Roll Initiative tops him back up to four. Over the following rounds the ogre is worn down; Aldric is bloodied but standing.*
+*The crew fights an ogre in a working scene.  Aldric (Sword 1, 4 HP, chain mail AC 3, arming sword, buckler) rolls Initiative. His sword (2) and buckler (1) give three dice, and his level one more, so his Fuel maximum is four. He rolls 6, 4, 3, 1. Two show 3 or 4, so his Initiative is 2. The ogre's group rolls **1d6** = **2**. Aldric matches it, so he goes before the ogre. On his turn a Veteran gets two attacks. With a one-handed sword (2 slots) each is a single die. He burns the 4 at the ogre and holds his second attack to Block. The ogre wears nothing but hides, so its Monster Stack is 8 soft cards. The 4 takes one card off. Then the ogre's club comes: something that big rolls 2d6, and a 5 and a 5 make **10**. Aldric spends his held attack to Block. He burns the 6, and he has the Trait for his sword (Parrying, 2 slots) and his buckler (1 slot), so they take 3 more off: 10 − 6 − 3 = 1, and his mail soaks it. The 6 Sparks, so he Fuels a Counterattack with the 3: one more card. He keeps the 1, and the next Roll Initiative tops him back up to four. Over the following rounds the ogre is worn down; Aldric is bloodied but standing.*
 
 When you face control magic, you **Defend** the same way you defend a blow, but a clean overrun lands the effect (stun, hold, charm, sleep), not HP damage. See *Defending against a spell* in [[Burners Sorcerie]].
 
@@ -780,7 +780,7 @@ Wound + failed Shock may break a non-melee Action — see *Mid-tempo disrupt*.
 
 **Constrict.** Some monsters have special attacks that man-handle and deal damage at the same time, a giant crab's pincer, an octopus tentacle, coils of a serpent. If not fully defended the target is man-handled and takes damage. Armor only applies to reduce damage after seeing if the attack was fully defended, so it does not help avoid the squeeze.
 
-**The Referee's hand.** The Referee may always deal less damage than a blow could do when the situation calls for it. In the same spirit, the Referee may rule that a monster's special attack (poison, a grab, a level drain) lands only on a Spark rather than on every hit.
+**The Referee's hand.** The Referee may always deal less damage than a blow could do when the situation calls for it. A monster's special attack (poison, a grab, a level drain) lands in full on every touch. In the same spirit, the Referee may soften it: a lesser effect on a touch and the full effect on a Spark (a 6 on its damage roll), or only on a Spark.
 
 ### Armor
 
@@ -818,7 +818,7 @@ When you endure cleanly you avoid the bite: the fitting Approach against its Ris
 
 ## Area Effects
 
-Counter a monster breath by raising your shield (a legendary shield is broad), by **Warding** magical breath, by cover, or by eating the quoted damage. A **spell** area effect Defends like any other hostile working — see [[Burners Sorcerie]].
+Counter a monster breath by raising your shield (a legendary shield is broad), by **Warding** magical breath, by cover, or by eating the damage. A **spell** area effect Defends like any other hostile working — see [[Burners Sorcerie]].
 
 ## Influence
 

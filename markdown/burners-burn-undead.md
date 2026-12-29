@@ -64,11 +64,16 @@ Tainted Wounds are more dire. At midnight, any character with one or more Wounds
 
 ### Undead Specials
 
-OSE specials may land on any touch; that is the ceiling and the default. Dial down only when the fight wants it: a named attack, a Spark, or the stronger specimen.
+Every touch carries the special, in full.
 
-- **Ghoul paralysis:** by default, any claw or bite that touches may paralyze. Dial down to bite only, Spark only, or "ghoul leader only" as needed.
-- **Wight drain:** by default, any touch curses a Trait (below).
-- **Mummy rot:** by default, any touch carries the rot. Treat it as undead Taint and disease; *Cure Disease* is the clean cure.
+- **Ghoul paralysis:** any claw or bite that touches you paralyzes.
+- **Wight drain:** any touch curses a Trait (below).
+- **Mummy rot:** any touch carries the rot. Treat it as undead Taint and disease; *Cure Disease* is the clean cure.
+
+The Referee may soften a special to fit the situation, in one of two ways:
+
+- **A lesser effect on a touch, the full effect on a Spark** (a 6 on the damage roll). A ghoul's touch numbs the limb, and a Spark paralyzes.
+- **Only on a Spark.** A touch does nothing more than its damage.
 
 ### Level Drain > Trait Curse
 

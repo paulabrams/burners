@@ -27,11 +27,11 @@ Heat is the crew's shared **collateral** and the spine of every scene — the fu
 
 **Feed it.** Every shortfall the crew can't soak raises Heat by what they fell short — compress big misses, a botched sneak is +1 or +2, not +5. A blow past a defense, a blown roll, a hard parley all feed it, and you may raise it by fiat when fresh danger walks in (reinforcements, a lit lantern, the storm arriving), announced. Wounds do not feed Heat; they carry their own pressure.
 
-**Telegraph threats to set the room.** Rough rubric: raise Heat toward the shown monster's **HD** — lower if the foe is disadvantaged, higher if it owns the situation. Reveal in stages and the gauge climbs with the fiction — spoor, then half-eaten kills, then the beast at full HD (a pack: summed HD, capped by chokepoints and the dark). Show the signs for slow dread; conceal them for an ambush that raises no Heat and strikes with surprise on round 1 instead (surprised side dead last — [[Burners Adventure Game#Combat]]). Its presence sets the room; its attacks still quote its own Damage. Heat prices the situation — never the Monster Stack, never Initiative.
+**Telegraph threats to set the room.** Rough rubric: raise Heat toward the shown monster's **HD** — lower if the foe is disadvantaged, higher if it owns the situation. Reveal in stages and the gauge climbs with the fiction — spoor, then half-eaten kills, then the beast at full HD (a pack: summed HD, capped by chokepoints and the dark). Show the signs for slow dread; conceal them for an ambush that raises no Heat and strikes with surprise on round 1 instead (surprised side dead last — [[Burners Adventure Game#Combat]]). Its presence sets the room; its attacks still roll their own damage. Heat prices the situation — never the Monster Stack, never Initiative.
 
 **Work the valves.** Heat falls when the crew acts on the room, not on request: fell or lose a named threat, −2; remove a named source (quench the fire, learn the ward-phrase), −1 or more; a Double Sweet vents 1; a steadying word or plan you buy, −1 once a scene. Folding ends the scene and cools to the next base. Downtime — a safe camp, a town between jobs — cools to base; a job that ended loud raises the base of what follows until the crew lies low and spends coin. Carousing is maintenance, not vice.
 
-Heat is collateral and unpaid Risk, not the enemy Initiative dish. Foes roll a **group 1d6** for order (see *Monsters at speed*). Optional press remains a Referee call when a quote should bite harder — it does not require rolling Heat as a Fuel pool. Finish it or fold.
+Heat is collateral and unpaid Risk, not the enemy Initiative dish. Foes roll a **group 1d6** for order (see *Monsters at speed*). Finish it or fold.
 
 ---
 
@@ -75,7 +75,7 @@ Searching costs a Turn. What it buys depends on what they tell you they are doin
 2. **Give the information.** Anything a careful person would notice in ten minutes, they notice — no roll. The scratched flagstone, the draft, the tool marks, the chest whose lid sits a finger too high. You are not hiding facts; you are charging time for them.
 3. **Roll only if it is still uncertain.** When the method might work and might not, it is `2d6 + Craft` vs the Risk. When the method plainly works on that problem, it works. When it plainly does not — bare hands on a masterwork lock — say so and let them spend the Turn elsewhere.
 
-A trap the party has been told about is a puzzle, not a gotcha (see [[Burners Principles#No gotchas]]). Spring it undetected only when they walked past the sign or never looked. The trap quotes flat Damage — no Fuel up out of combat; armor soaks, rest to HP.
+A trap the party has been told about is a puzzle, not a gotcha (see [[Burners Principles#No gotchas]]). Spring it undetected only when they walked past the sign or never looked. Roll the trap's damage as the module prints it — no Fuel up out of combat; armor soaks, rest to HP.
 
 A search spends a Turn either way: make a Turn Check. A fruitless search still risks the light and still stirs the place.
 
@@ -162,7 +162,7 @@ Light lives on the Turn Check's black die. Fatigue is why the party cannot crawl
 
 A Journeyman keeps the band fresh. The [[Burners Adventure Game|Journeyman's craft]] reduces party-wide travel, weather, and survival costs by the Journeyman's Craft level, and fatigue in the dark is a survival cost like any other. Subtract the Journeyman's Craft from the tick for everyone they are leading: Craft 1 shrugs off a routine +1 entirely. Fatigue bites when the party has no Journeyman, when the Journeyman is down or split off from the group, or when the place is harsh enough to outrun their level. Scale the tick to the dungeon — a mild crawl adds 1, a brutal one (heat, thin air, crushing dark) adds 2 or 3, so a Journeyman's Craft matters more the worse the ground gets.
 
-The over-extended party is the danger this builds: the grind pushes Heat up even when nothing is attacking, so a crew that lingers, lost and tired, walks into the next fight against a hotter scene — Risks bite harder and optional presses hit harder. "We're worn thin and the room's boiling, and nothing's even swung at us yet — we have to get out" is the pressure a long crawl builds even when nobody has taken a wound.
+The over-extended party is the danger this builds: the grind pushes Heat up even when nothing is attacking, so a crew that lingers, lost and tired, walks into the next fight against a hotter scene, and Risks bite harder. "We're worn thin and the room's boiling, and nothing's even swung at us yet — we have to get out" is the pressure a long crawl builds even when nobody has taken a wound.
 
 ### Cooling off — and how HP comes back
 
@@ -218,22 +218,19 @@ Reaction sets the starting disposition; the Two Steps and Influence carry the sp
 
 A monster is any enemy: Hit Dice, an armor equivalent, attacks, and a way to keep score on it. Its Hit Dice are its level: most humans are 0, most orcs are 1, a veteran higher. Burner-side Fuel economy: [[Burners Principles#Pools, not fixed numbers]].
 
-**Points or Cards.** There are two ways to keep a monster's score, both viable, and the players see it either way. **Points** are the default, the old-school way: traditional hit points from the module, and the monster's AC soaking every hit, as sharp, raw numbers. **Cards** are the option, coarse and tactile: hit cards, a public **Monster Stack** of **2 × HD** playing cards, with each blow rounded into cards you throw on the table. We play Cards at our table. Pick one for the campaign, or mix them in one fight: cards for a knot of goblins, points for the troll. *Monsters at speed* holds for both; only the blow differs, in *Points* and *Cards* below.
+**Points or a Monster Stack.** There are two ways to keep a monster's score, both viable, and the players see it either way. **Points** are the default, the old-school way: traditional hit points from the module, and the monster's AC soaking every hit, as sharp, raw numbers. A **Monster Stack** is the option, coarse and tactile: a public stack of playing cards, usually 2 per Hit Die, with each blow rounded into cards you throw on the table. We play Monster Stacks at our table. Pick one for the campaign, or mix them in one fight: stacks for a knot of goblins, points for the troll. *Monsters at speed* holds for both; only the blow differs, in *Points* and *Monster Stack* below.
 
 ### Monsters at speed (preferred Referee mode)
 
-**Monsters have Hit Dice.** Keep score on each one with hit points (*Points*) or a Monster Stack of hit cards (*Cards*). Players like a fat Fuel pool; you keep the enemy side **small and quotable**.
+**Monsters have Hit Dice.** Keep score on each one with hit points (*Points*) or a stack of cards (*Monster Stack*). Players like a fat Fuel pool; you keep the enemy side **small and quick**.
 
 **Initiative.** Each distinct enemy group rolls **1d6** every Round Initiative (reroll each round; no declare-before-roll). Shambling / acts last as written — skip the die, go last. Round 1 surprise: a surprised side is dead last that round (Fuel and Actions unchanged). PC Initiative stays the count of 3s and 4s on Fuel — [[Burners Adventure Game#Combat]]. Win the number and the whole Action is theirs then. A Burner may hold any of it for a trigger; when a held attack and a foe's go off together, more weapon slots strikes first, and same slots land together — [[Burners Adventure Game#Combat]].
 
-**Free attack (quote).** Flat damage — no die from an Init pool.
+**Monster damage.** Roll a d6 for each attack, 2d6 for something large, like an ogre or a giant, or 3d6 for something truly huge, like a dragon or a kraken. The roll is the damage.
 
-| Fiction | Quote |
-| --- | ---: |
-| Light (dagger, claw d4) | **2** |
-| Common (sword, claw d6, tentacle+cutlass) | **2** or **3** |
-| Heavy (d8, axe, crab smash) | **4** |
-| Huge (d10+, ogre, polearm-beast) | **5** |
+**A rolled 6 Sparks.** Roll one more d6. Either add it to the damage, or use it for a special effect: how hard the poison bites, how many rounds the grab holds. The Referee picks which. The extra die never Sparks again.
+
+**Special attacks.** Poison, a grab, a level drain: it lands in full on every touch. You may soften it to fit the situation: a lesser effect on a touch and the full effect on a Spark, or nothing extra unless it Sparks.
 
 **Grab / constrict.** Printed grab, pincer, coil: see **Constrict** in [[Burners Adventure Game#Combat]].
 
@@ -252,16 +249,14 @@ Take it from the monster's D&D armor class, or just say what it looks like.
 
 **Resistances and Banes.** A monster's stat line can name weapons, tags, or stuff that bite it less or more. Write them down before play so nobody argues them mid-fight, and tell the players the first time one shows, the same as the AC.
 
-- **Resistances:** −2 against what's named, or −4 for what barely touches it. A skeleton resists Cutty weapons (−2), and arrows rattle through its empty ribs (−4).
+- **Resistances:** with Points, −2 against what's named, or −4 for what barely touches it. A skeleton resists Cutty weapons (−2), and arrows rattle through its empty ribs (−4). With a Monster Stack, a resistance means more hard cards instead (see *Monster Stack*).
 - **Bane:** +2. Silver for the werewolf, fire for the troll.
 
-*Skeleton: AC 1, 1 HD (HP 4, or 2 cards). Cutty −2, arrows −4.*
+*Skeleton: AC 1, 1 HD. Points: HP 4, Cutty −2, arrows −4. Monster Stack: 1 soft and 1 hard.*
 
 **Tactics:** the right weapon for the foe is the players' call, and they can see the numbers. Hand the big steel to whoever can reach; Block with the shield while it works. A sword against a troll's mail only chips at it, and less in untrained hands.
 
-**Press (optional).** When a quote should bite harder, add one of the Referee's dice to it or bump by fiat — not a Heat Initiative pool.
-
-**Hordes.** Shared group d6 for the knot. Attacks = bodies in reach. One **Monster Stack** (2 × HD cards) per body, or its own hit points with Points; their kit only sets the AC. Fat stacks for solos and named threats.
+**Hordes.** Shared group d6 for the knot. Attacks = bodies in reach. One **Monster Stack** per body, or its own hit points with Points; their kit sets the AC, or how many cards are hard. Fat stacks for solos and named threats.
 
 **Shambling** → act last.
 
@@ -285,19 +280,38 @@ Resistances and Banes go on the same total: −2 or −4 for what it resists, +2
 
 *A sword (2 slots) hits a goblin (AC 2, HP 4) with a 3: 3 + 2 − 2 is 3, and the tally reads 3 / 4. A greatsword (4) hits the troll with 5 and 4: 9 + 4 − 3 is 10, and the tally reads 10 / 30. Without the greatsword Trait, the greatsword adds 2, not 4: 9 + 2 − 3 is 8. A dagger (1) hits a knight in full plate (AC 5) with a 4: 4 + 1 − 5 is nothing. Find bigger steel.*
 
-Points run a little faster than Cards for trained hands, and armor counts for more: plate shrugs off small blades. If a solo drops too fast, give it more hit points for the fight.
+Points run faster than a Monster Stack for trained hands, and armor counts for more: plate shrugs off small blades. If a solo drops too fast, give it more hit points for the fight.
 
-### Cards
+### Monster Stack
 
-Hit cards: deal each monster a **Monster Stack** of **2 × HD** playing cards. Ignore rank and suit. The stack stands in for hit points, about 5 points of damage to a card.
+Deal each monster a stack of playing cards, usually 2 per Hit Die. Ignore rank and suit. The stack stands in for hit points. Each card is **soft** (face-down, so the back shows) or **hard** (armored, face-up). How many of each is your call. If you want somewhere to start, go by what the monster's hide or armor is like:
 
-**One blow, with Cards:**
+| Armor like | Cards per Hit Die | For example |
+| --- | --- | --- |
+| Little or none | **2 soft** | Wolf, zombie, townsfolk |
+| Leather | **1 soft, 1 hard**, or 2 soft | Goblin, orc, bear |
+| Chain | **2 hard** | Troll, gnoll, man-at-arms |
+| Plate, or resists non-magic weapons | **3 hard** | Dragon, giant crab, werewolf |
+| Plate, and resists non-magic weapons | **4 hard** | Vampire |
 
-1. Compare the weapon's **slots** to the monster's **AC**. Slots higher: **+2** damage. Equal: nothing. Slots lower: **−2** damage.
-2. Divide by 5. With the weapon's **Trait**, round up; without it, round down. Zero or less bounces.
-3. Pop that many cards.
+Most monsters fit the first three rows. The last two rows are for the tough ones. *A troll with 5 Hit Dice has 10 hard cards. A dragon with 5 Hit Dice has 15.*
 
-| Damage | Hits with the Trait | Hits without |
+**It's your call.** The table is only a starting point. A mook might get just 1 card, and a boss might get 6.
+
+**Order the stack.** Players always play against the top card. Hard cards usually go on top, armor over meat, but you can stack them in any order, even alternating hard and soft. Or shuffle them, each card keeping its side up, and nobody knows where the next hard spot is.
+
+**The table is for you, not the players.** They see a stack of cards, hard and soft, and play the cards as they lie. They don't need to know how the cards got there.
+
+**Magic and the right tool.** An enchanted weapon gets through hard cards with its extra die, and so does the right tool, like silver on a werewolf.
+
+**One blow, with a Monster Stack:**
+
+1. Take the damage. A Bane is +2.
+2. Divide by 5. With the weapon's **Trait**, round up; without it, round down.
+3. Look at the top card. If it's hard, the blow loses one card.
+4. Pop that many cards off the top. Zero or less bounces.
+
+| Damage | Cards with the Trait | Cards without |
 | --- | ---: | ---: |
 | 1–4 | 1 | 0 |
 | 5 | 1 | 1 |
@@ -307,9 +321,7 @@ Hit cards: deal each monster a **Monster Stack** of **2 × HD** playing cards. I
 | 15 | 3 | 3 |
 | 16–19 | 4 | 3 |
 
-A resistance or Bane takes the place of the comparison, whatever the weapon's slots: the skeleton's −2 against a Cutty blade stands even when the blade outweighs its AC. A mace still compares as usual, 2 slots against AC 1, +2.
-
-*A sword (2 slots) against a goblin (AC 2): even. A blow of 4 is one card with the sword Trait, and bounces without it. Against a troll (AC 3) the sword is lower: 4 is 2, one card trained, nothing untrained. A greatsword (4) against the troll: 5 and 4 is 9, +2 is 11, three cards.*
+*A sword hits a wolf, all soft cards, with a 4: one card with the sword Trait, and nothing without it. The same 4 bounces off the troll's hard cards. A greatsword hits the troll with 5 and 4: 9 is two cards, less one for the armor, so one hard card. Once the hard cards are gone, the same 9 pops two.*
 
 **Dead** = stack empty; scoop.
 
@@ -317,7 +329,7 @@ A resistance or Bane takes the place of the comparison, whatever the weapon's sl
 
 When the fight starts, roll a small handful of dice face-up. They are your dice for the whole fight: spent dice are gone, and they do not refill at Round Initiative. You pick how many. A good default is the Hit Dice of the biggest monster in the room or one per player, whichever is greater: an ogre of HD 4 against three players is four dice; a knot of orcs against five players is five.
 
-They put some chance into the fight so it doesn't run like clockwork. Add one to a quote to press it, or burn a 6 to get a foe past the line, rarely (see *Line of attack*). Because they never refill, the 6s stay scarce.
+They let a foe pull the odd trick. Burn a 6 to get a foe past the line, rarely (see *Line of attack*). Because they never refill, the 6s stay scarce.
 
 They are not a Fuel pool. Monsters don't Defend with them, and they don't decide who goes first: each foe group still rolls its 1d6 every round. Don't try to match the Burners die for die. The players should come away feeling clever, and the monsters are not as clever.
 

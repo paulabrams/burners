@@ -49,9 +49,7 @@ In a long fight, fatigue fills one of your empty slots, then another, as you tir
 
 ## Referee
 
-**Monster damage.** A monster hits for its Hit Dice or its weapon's slots, whichever suits it. The Referee rolls a d6 with each attack: a 6 Sparks, adding 6 to the damage, or, for a monster with a special attack, triggering it instead (poison, a grab, a knockdown). Giants and other freakishly strong monsters roll 2d6, so they Spark more often.
-
-**Monster special attack dial.** Every touch is the ceiling and the default: the Referee may have a monster's special land any time the blow touches. Dial down from there if the fight wants it: only on a named attack, only on a Spark, or only for a stronger specimen. If no sharper rule is set, a monster Spark may trigger the special instead of adding 6 damage.
+**Monster damage.** The Referee rolls a d6 for each attack, 2d6 for something large, like an ogre or a giant, or 3d6 for something truly huge, like a dragon or a kraken. A 6 Sparks: roll one more d6, and either add it to the damage or use it for a special effect (poison, a grab, a knockdown).
 
 ## Dropped rules
 

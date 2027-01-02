@@ -658,7 +658,7 @@ Helped, you make a **survival check**: **`2d6 + Craft` vs total wound severity**
 
 **Full HP closes wounds.** Maimings at the brink do not heal on their own.
 
-- **Hour Rest** (one hour, food and water): recover **all HP** to maximum — **only if you have no Wound**. If you are Wounded, Hour Rest does nothing for HP until you are whole again. HP lost to undead does not fill on Hour Rest until magical healing or Purge — [[Burners Referee Guide#Undead]].
+- **Hour Rest** (one hour, food and water): recover **all HP** to maximum — **only if you have no Wound**. If you are Wounded, Hour Rest does nothing for HP until you are whole again. HP lost to undead is Tainted: rest, potions, and ordinary healing magic do not bring it back. See [[Burners Burn Undead#Touch of the Fallen]].
 - **Wounded:** recover **1 HP per day** naturally (safe rest with food) until **full HP**, then the Wound closes. *Stanch*, other Vitae, potions, and chirurgeons can restore HP sooner; *Healing Touch* does not help at **0 HP or less** — that is *Stanch*. An **aggravated Wound** (undead, disease, moon-sick, and the like) ignores ordinary recovery — natural climb, Hour Rest, and normal healing spells/potions do not improve HP until the Wound is cleared (Purge / Cure Disease / the fitting cleanse). See [[Burners Referee Guide#Undead]].
 - **First aid** (Craft): tends a wound in the field; it does not restore HP by itself, but can be the **help** that lets you attempt the survival check.
 
@@ -716,7 +716,7 @@ If you empty your hand on offense you are caught winded until the next Roll Init
 
 **Your 6s.** When you burn a 6 on a cast or a Ward using an Arcana you have the Trait for, you may take your gear instead of the Spark: add the Arcana's slots, free. Each Arcana adds its slots once per cast. Taking your gear is instead of the Spark, so that 6 strikes nothing else. Roll two 6s and one may take your gear while the other Sparks. In the dirt, the re-rolled face stands: a re-rolled 6 may take your gear. A cursed Trait never adds slots. A 1 is just a low die.
 
-Weapons don't add on a 6: their slots already count against the foe's armor on every blow (see *Monsters*). Shields and Parrying weapons give their slots when you Block, on any face (see *Block*).
+Weapons don't add on a 6. Against a monster with Points, their slots already count on every blow (see *Monster* in the glossary). Shields and Parrying weapons give their slots when you Block, on any face (see *Block*).
 
 A **Parrying** weapon parries by its shape: swords, the langes messer, the parrying dagger. When you Block, it takes its slots off the blow, like a shield. A weapon without the tag (dagger, axe, mace, spear) takes nothing off.
 
@@ -729,7 +729,7 @@ A **Parrying** weapon parries by its shape: swords, the langes messer, the parry
 - **Spark: Past them.** Burn a 6 to get an attack past someone in the line, friend or foe, to your target. The 6 is a cost, not the blow's damage. Without it the attack hits whoever is in the line. See *Finding an opening* under *Friction*.
 - **Spark: Counterattack.** After a Defend Sparks (except under Cover), Fuel the Spark to strike (burn Fuel as for a normal melee attack). The Spark buys the attack; see *Counterattack*.
 
-**Attacking.** You make one attack a round (as a Veteran you make more; see below). Burn one Fuel die; its face is the damage. A two-handed weapon of 3+ slots wielded in two hands can burn a second die. In one hand it burns one. The second die is for a full swing or thrust with nothing in the way: not past someone in the line, not in a crawlway or a tight press, not through bars or over a wall. Hindered, it burns one. Up to two dice a blow from mundane steel, all burned from your Fuel, their faces together the damage. Against a Burner: Defend first, then leftover, armor soaks, rest to HP — past 0 the overflow is a Wound. Against a monster: compare your weapon's slots to its armor, and the Referee converts the damage (see *Monsters* in the glossary). With the weapon's Trait, round the cards up; without it, round down. A trained hand always bites; an untrained one needs a big blow. Because armor soaks leftover on every blow, a flurry of small hits is how you cut down an unarmored Burner; heavier steel cracks plated kit. Hunting bows and other 2-slot arms stay one die.
+**Attacking.** You make one attack a round (as a Veteran you make more; see below). Burn one Fuel die; its face is the damage. A two-handed weapon of 3+ slots wielded in two hands can burn a second die. In one hand it burns one. The second die is for a full swing or thrust with nothing in the way: not past someone in the line, not in a crawlway or a tight press, not through bars or over a wall. Hindered, it burns one. Up to two dice a blow from mundane steel, all burned from your Fuel, their faces together the damage. Against a Burner: Defend first, then leftover, armor soaks, rest to HP — past 0 the overflow is a Wound. Against a monster: with Points, add your weapon's slots, and its AC soaks the hit. With a Monster Stack, divide by 5 and pop that many cards. Either way, the weapon's Trait makes the blow count for more (see *Monster* in the glossary). Because armor soaks leftover on every blow, a flurry of small hits is how you cut down an unarmored Burner; heavier steel cracks plated kit. Hunting bows and other 2-slot arms stay one die.
 
 **Veteran Attacks.** As a Veteran you strike more than once: one extra attack per Sword level. At Sword 1 you make two. At Sword 3 you make four. Each is its own blow of its own dice, all inside your single Attack action. Each may fall on the same foe or spread across several. Any of these attacks may instead be spent to **Block** a blow at you or an adjacent ally, or held for a **Counterattack**.
 
@@ -750,6 +750,9 @@ A **Parrying** weapon parries by its shape: swords, the langes messer, the parry
 | Sword and buckler | 3 |
 | Sword and heater | 5 |
 | Sword and tower | 7 |
+
+**A Block is Fuel.** What your gear takes off counts the same as the dice you burned. If nothing is left before armor, the blow never touched you, and a special attack that needs a touch fails.
+
 **Counterattack.** When a foe in reach does something other than a melee attack — cast, shoot, flee, drink, rise, and the like — a **Veteran** may spend a melee attack at the same time. Resolve it as a normal melee attack (burn Fuel) simultaneous to the action.
 
 When you are both meleeing, there is no free Counterattack — their swing is steel meeting steel. The opening comes only if a Defend **Sparks** (except under Cover). The 6 already counted on the Defend; the Spark buys the attack (it does not spend from your attack allotment). Fuel it — burn Fuel as for a normal melee attack — to strike.

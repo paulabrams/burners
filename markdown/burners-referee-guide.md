@@ -182,15 +182,15 @@ Player rules: [[Burners Burn Undead]].
 
 **Undead.** They have unnatural senses that can find the living — they do not rely on eyes or ears. Some can be driven back by fire (husks that fear it recoil from a brand; the brand is the right tool; willful undead do not). They do not die unless purged in fire — Cracked or emptied stacks get back up if you leave the bones. Anyone slain by undead rises as undead unless you burn their bones.
 
-**Damage.** Damage inflicted by undead does not come back with Hour Rest or the day's climb. Magical healing, or Purge. A 3 HP nick stays gone; a 3-point undead Wound will not close with sleep.
+**Damage.** Damage inflicted by undead is Tainted. It does not come back with Hour Rest, the day's climb, potions, or ordinary healing magic. Purge it with fire, purify it with holy water, or use *Sun Beam* or *Cure Disease*. A 3 HP nick stays gone; a 3-point undead Wound will not close with sleep.
 
 **Purge:** spend one Incendiary. You gain a Wound equal to the hit points of damage you are purging — 5 HP lost, purged, is a 5-point burn Wound. Survival as after any Wound. Live: the taint is gone (the burn is an ordinary Wound). Die of the fyre: rest, no spawn.
 
-**Midnight:** any Wound inflicted by undead worsens by `1d6` + HD (skeleton `1d6+1`, zombie `1d6+2`, wight `1d6+3`). Immediate Survival (`2d6 + Craft` vs severity, helped if a friend holds you). Fail, or alone → die. Die unclean → spawn.
+**Midnight:** anyone with one or more Wounds inflicted by undead loses `1d6` HP, and the Wound worsens by as much. Immediate Survival (`2d6 + Craft` vs severity, helped if a friend holds you). Fail, or alone → die. Die unclean → spawn.
 
-*Herrick has 3 HP and gambeson (AC 2). A barrow-wight (HD 3) hits him for 5; he burns nothing; leftover 5, gambeson soaks 2; he drops to 0 — luck spent, no Wound, 3 HP stolen. Hour Rest will not fill him. A potion would. Or they purge: 3-point burn Wound, Survival vs 3. Live: ordinary Wound. Next blow is 9, leftover 9, soak 2, he goes to −4: undead Wound, severity 4. Shock, then help after the fight, survival holds. Still unclean. At midnight it worsens by `1d6+3`, then Survival — or they purge him first. Die unclean and he rises. Die of the purge and he rests.*
+*Herrick has 3 HP and gambeson (AC 2). A barrow-wight (HD 3) hits him for 5; he burns nothing; leftover 5, gambeson soaks 2; he drops to 0 — luck spent, no Wound, 3 HP stolen. The blow touched him, so it takes a Trait, and one more for each 1 on the wight's three dice. Neither Hour Rest nor a potion will fill him. Holy water would. Or they purge: 3-point burn Wound, Survival vs 3. Live: ordinary Wound. Say they don't, and the next blow is another 5. He burns nothing; gambeson soaks 2; he goes to −3: undead Wound, severity 3, and the touch takes Traits again. Shock, then help after the fight, survival holds. Still unclean. At midnight it worsens by `1d6`, then Survival — or they purge him first. Die unclean and he rises. Die of the purge and he rests.*
 
-No level loss on touch unless you prefer it. Run OSE undead as written; overlays: [[Burners OSE Conversions#Undead]].
+**Level drain** takes Traits instead. Every touch takes the Trait they used; then roll a d6 for each of the undead's Hit Dice, and each 1 takes one more. Only a great quest wins them back. See *Level Drain* in [[Burners Burn Undead]]. Run OSE undead as written; overlays: [[Burners OSE Conversions#Undead]].
 
 ---
 
@@ -329,7 +329,9 @@ Most monsters fit the first three rows. The last two rows are for the tough ones
 
 When the fight starts, roll a small handful of dice face-up. They are your dice for the whole fight: spent dice are gone, and they do not refill at Round Initiative. You pick how many. A good default is the Hit Dice of the biggest monster in the room or one per player, whichever is greater: an ogre of HD 4 against three players is four dice; a knot of orcs against five players is five.
 
-They let a foe pull the odd trick. Burn a 6 to get a foe past the line, rarely (see *Line of attack*). Because they never refill, the 6s stay scarce.
+**For a tougher fight, roll more.** You don't need to touch the monster's Hit Dice, damage, or cards. Roll fewer for a fight that should go easy.
+
+Spend them whenever you like. Add one to a monster's blow when it should hit harder, or burn a 6 to get a foe past the line (see *Line of attack*). Because they never refill, every one you spend counts, and the 6s stay scarce.
 
 They are not a Fuel pool. Monsters don't Defend with them, and they don't decide who goes first: each foe group still rolls its 1d6 every round. Don't try to match the Burners die for die. The players should come away feeling clever, and the monsters are not as clever.
 

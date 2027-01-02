@@ -47,7 +47,7 @@ Anyone they slew may look only dead — a friend, a hireling, a Boss's sworn han
 
 ## Touch of the Fallen
 
-You are **touched** when any part of an undead blow is left after you Defend with Fuel, even if your armor soaks the rest. Armor does not keep out the grave-cold. Cut the whole blow with Fuel and you were not touched.
+You are **touched** when any part of an undead blow is left after you Defend with Fuel, even if your armor soaks the rest. Armor does not keep out the grave-cold. Cut the whole blow with Fuel and you were not touched. A Block is Fuel: what your shield and Parrying weapons take off counts, so a good Block keeps the dead off you.
 
 Hit points lost to undead are Tainted and do not come back with normal rest. For example, a hit from a *wight* might inflict 6 HP, and if the character has 3 armor they will take 3 Tainted HP and will not return when resting or even sleeping.
 
@@ -60,14 +60,14 @@ Healing magic and potions do not restore Tainted HP. *Healing Touch*, *Stanch*, 
 - *Sun Beam* (Vitae 3) burns it out the way fire does, with no incendiary spent. Anyone standing in the daylight may purge all their Tainted HP, and takes a burn Wound equal to the HP purged.
 - *Cure Disease* (Vitae 5) purifies all Tainted HP in the creature touched, with no Wound. Undead Taint is a magical affliction, so the caster rolls Sorcerie against the Referee's Risk.
 
-Tainted Wounds are more dire. At midnight, any character with one or more Wounds inflicted by undead loses an additional 1d6 HP.
+Tainted Wounds are more dire. At midnight, any character with one or more Wounds inflicted by undead loses an additional 1d6 HP, then rolls survival (see *Wounds* in [[Burners Adventure Game]]).
 
 ### Undead Specials
 
 Every touch carries the special, in full.
 
 - **Ghoul paralysis:** any claw or bite that touches you paralyzes.
-- **Wight drain:** any touch curses a Trait (below).
+- **Level drain** (wight, wraith, spectre, vampire): any touch takes a Trait, maybe more (below).
 - **Mummy rot:** any touch carries the rot. Treat it as undead Taint and disease; *Cure Disease* is the clean cure.
 
 The Referee may soften a special to fit the situation, in one of two ways:
@@ -75,14 +75,26 @@ The Referee may soften a special to fit the situation, in one of two ways:
 - **A lesser effect on a touch, the full effect on a Spark** (a 6 on the damage roll). A ghoul's touch numbs the limb, and a Spark paralyzes.
 - **Only on a Spark.** A touch does nothing more than its damage.
 
-### Level Drain > Trait Curse
+### Level Drain
 
-Level Drain is a classic ability of some kinds of powerful undead. In Burners, this ability is replaced by the Trait Curse. Rather than losing an experience level, the character has a Trait cursed each time they are touched. Roll to see which of your uncursed Traits it takes. Mark the cursed one. Undead that drain two levels, such as spectres and vampires, curse two Traits with each touch.
+The worst of the dead take more than blood. Undead that drain levels in other games take your Traits.
+
+**Every touch takes the Trait you used.** That is the weapon, shield, or Arcana you met the blow with. If you used none, roll for it. Then the Referee rolls a d6 for each of the undead's Hit Dice, and each 1 takes one more Trait. Roll for which.
+
+Cross it out. You are untrained in it now: its Fuel dice are gone as if you had dropped the item, and so is everything else the Trait gave you. Its Signature goes with it. You cannot learn it again; it has to be won back.
+
+Lose your last Trait and you die, and rise as undead of the kind that took it, usually under its control.
+
+*A wight (3 Hit Dice) gets a touch past Aldric's sword. His* arming sword *Trait is gone. The Referee rolls three dice: 5, 3, 1. One more goes. He rolls, and it's* ambush.
+
+**A great quest wins them back.** It is a whole adventure aimed at the thing that took them. It leads somewhere you would rather not go, it costs you something, and it can fail. Burning the bones is not enough. For a wight, find the oath or the lord that binds it, and release it. For a spectre, learn its name and lay it in its own grave. For a vampire, destroy it. One quest wins back every Trait that undead took, from everyone it touched.
+
+### Trait Curse
+
+A night hag, a witch, a demon, one of the Kha'din, or some other old malice may curse a Trait instead of taking it. Roll to see which of your uncursed Traits it is, and mark it.
 
 **Its 1s hate you.** A cursed Trait still works, but whenever you lean on it and dice hit the table, any 1 turns against you. Out of combat, a single 1 is a fumble. In combat, any 1 you burn through it, in a blow, a Defend, or a cast, wakes the curse, and the Referee describes what goes wrong. A cursed Trait never adds the item's slots to a 6, either. Where no dice are rolled, the Trait works as it always did.
 
-The curse does not lift with rest or healing; only a great quest ends it. A character whose every Trait is cursed is slain and will rise as undead of the kind that cursed them (usually under their control).
-
 **Signatures.** A cursed Trait keeps its Signature, and the curse comes with it: a named sword on a cursed Trait carries the curse into every blow.
 
-**Not only the dead.** A night hag, a witch, a demon, one of the Kha'din, or some other old malice may curse a Trait the same way. The curse works as above. A character whose every Trait is cursed by such a thing does not rise as undead; they belong to whatever cursed them, in whatever way suits it.
+The curse does not lift with rest or healing; only a great quest ends it. If your every Trait is cursed, you belong to whatever cursed you, in whatever way suits it.

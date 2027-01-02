@@ -83,7 +83,7 @@ HP is luck and wind. The Wound is flesh. Finish it or fold, and get help when th
 
 **Preferred speed:** no. Each enemy group rolls **1d6** for order, rerolled each round. The Referee rolls a d6 for each attack, 2d6 for something large, or 3d6 for something truly huge. You Defend. They have a **Monster Stack** (2 cards per HD, each soft or hard), not a Fuel pool. Ordinary folk at that speed have no Fuel either — they do not get a free Defend.
 
-The Referee does roll a small handful of dice when the fight starts, as many as the Referee likes (try the biggest monster's HD or one per player, whichever is greater). On a rare 6 they get a foe past the line. They last the whole fight with no refill. They are not Fuel, never Defend, and don't replace the 1d6 for order. [[Burners Referee Guide#The Referee's dice]].
+The Referee does roll a small handful of dice when the fight starts, as many as the Referee likes (try the biggest monster's HD or one per player, whichever is greater). They spend them whenever they like: to make a blow hit harder, or on a rare 6 to get a foe past the line. They last the whole fight with no refill. They are not Fuel, never Defend, and don't replace the 1d6 for order. [[Burners Referee Guide#The Referee's dice]].
 
 **Optional:** a solo duel can run a monster as a Burner for spend and Defend. Initiative stays the group (or solo) 1d6. That is a demo tool, not the default. [[Burners Referee Guide#Monsters at speed (preferred Referee mode)]].
 

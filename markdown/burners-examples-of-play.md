@@ -91,8 +91,8 @@ Buried armed: **grave-sword** (**1d6**) and a **grave-byrnie** (old chain — lo
 **Round 1.**
 
 - **Wight**, two blows: the first at Brand rolls a **6** and Sparks, so the Referee rolls one more d6 (**3**) and adds it. The second, at Ilsa, rolls a **3**:
-  - → **Brand**: **6+3 = 9**. Leather soaks 1 → 8. He has not meleed → one die: burns a 5 → **3 to HP.** Brand 4 → **1.** *(Brand Fuel 2→1.)*
-  - → **Ilsa**: **3**. Leather soaks 1 → 2. She burns a 4 → **0.** *(Fuel 2→1.)*
+  - → **Brand**: **6+3 = 9**. He has not meleed → one die: burns a 5 → 4 left, so he is **touched**. Leather soaks 1 → **3 to HP**, Tainted. Brand 4 → **1.** The touch takes a Trait: he used none (Heart doesn't cover the sword), so he rolls among his four and crosses one out. The wight's three Hit Dice roll 5, 4, 2: no 1s, no more lost. *(Brand Fuel 2→1.)*
+  - → **Ilsa**: **3**. She burns a 4 → nothing left. Not touched, nothing taken. *(Fuel 2→1.)*
 - **Kragg** attacks (Veteran, two blows; 2-handed axe → two dice a blow) — having meleed, he Defends without limit for the rest of this round:
   - Blow A: 6+5 = **11** damage. Closed: Hits ⌈11÷5⌉=3, −1 → **2 Hits** → pop **2 hard**. Stack **2 hard / 2 soft**.
   - Blow B: 5+4 = **9**. Closed: ⌈9÷5⌉=2, −1 → **1 Hit** → **1 hard / 2 soft**.
@@ -104,6 +104,7 @@ Threat overcome → **vent 2 → Heat 7.**
 
 **Turn 7 — Strongbox.**
 
+- First they burn the Cellarer's bones, so it stays down.
 - Carried out whole (4 slots, by the weight of coin in it; Kragg drops a torch bundle to fit it).
 - Sefa checks for a second exit (Craft): Risk 7 → 2d6+1 = **11** ✓ — an old coal chute, out that way, skipping the flooded beam.
 - The search spends the Turn → Turn Check: red **3**, black **2**. Nothing.
@@ -112,7 +113,7 @@ Threat overcome → **vent 2 → Heat 7.**
 
 - **Downtime:** Heat cools to base; the job stayed quiet, so the town base is unchanged.
 - **Take:** strongbox (Referee: 400 gp + deed papers), 120 gp, silvered knife, **the Cellarer's grave-sword** — old, fine make, a worn-off name (a Signature waiting to be read) — and its **grave-byrnie** (mail; Kragg claims it).
-- **Hurts:** Brand at **1 HP** (no Wound — the pit and the wight stung but did not drive past 0). Ilsa unhurt. Hour Rest refills Brand. Ilsa may spend a sleep-recovery card to untap *Adhere*.
+- **Hurts:** Brand at **1 HP** (no Wound — the pit and the wight stung but did not drive past 0). One of his Traits is gone until a great quest wins it back. Ilsa unhurt. Hour Rest gives Brand back only the 1 HP the pit took; the wight's 3 are Tainted and need holy water or a purge. Ilsa may spend a sleep-recovery card to untap *Adhere*.
 - **Torches spent:** 2 (one drowned in the flood), restocked from the party inventory, which never runs out of torches. **Turn Checks:** 7, one wandering monster. Nobody counted Turns.
 
 ---
